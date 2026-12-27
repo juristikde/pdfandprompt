@@ -18,14 +18,14 @@
   },
   "upload": {
     "title": "Datei öffnen",
-    "cta": "Klicken oder Datei hierher ziehen",
+    "cta": "Klicke oder ziehe eine Datei hierher",
     "sub": "PDF, Bild, Text oder ZIP — mehrere Dateien möglich",
     "privacy": "Die Datei bleibt auf deinem Gerät. Nichts wird hochgeladen.",
     "first_load": "Beim ersten Einsatz lädt die Seite die Erkennungs-Engine und Sprachdaten. <strong>Deine Datei wird dabei nicht übertragen.</strong>",
     "paste_clipboard": "Aus Zwischenablage einfügen"
   },
   "ocr_config": {
-    "title": "OCR Konfiguration",
+    "title": "OCR-Konfiguration",
     "language_label": "Sprache",
     "language_placeholder": "Sprache suchen…",
     "page_range_toggle": "Seitenbereich",
@@ -86,7 +86,7 @@
     "structure": "Struktur",
     "ask_question": "Frage stellen",
     "question_label": "Frage",
-    "question_placeholder": "Ihre Frage…",
+    "question_placeholder": "Deine Frage…",
     "calc_and_copy": "Beantworten & Kopieren",
     "copied": "Kopiert ✓",
     "settings_applied": "Einstellungen übernommen",
@@ -135,7 +135,7 @@
     "pre_ocr": {
       "upload_title": "Datei öffnen",
       "upload_desc": "Öffne eine <strong>PDF-Datei</strong>, ein <strong>Bild</strong> oder eine <strong>ZIP-Datei</strong> — die Datei bleibt auf deinem Gerät, nichts wird hochgeladen. Oder klicke auf <strong>„Aus Zwischenablage einfügen“</strong>, um ein kopiertes Bild/PDF oder direkt Klartext zu übernehmen.",
-      "config_title": "OCR Konfiguration",
+      "config_title": "OCR-Konfiguration",
       "config_desc": "Stelle <strong>Sprache</strong>, Seitenbereich und Optionen ein.",
       "run_title": "Text auslesen",
       "run_desc": "Klicke auf <strong>Text auslesen</strong>. Die Erkennung läuft auf deinem Gerät."
@@ -471,6 +471,10 @@
   "lang_hint": {
     "auto_applied": "{lang} erkannt, damit ausgelesen. Die Sprache kannst du jederzeit ändern.",
     "uncertain": "Sprache nicht sicher erkannt. {lang} wird verwendet.",
-    "dismiss": "Nicht jetzt"
+    "dismiss": "Nicht jetzt",
+    "status_auto": "{lang} (automatisch erkannt)",
+    "status_uncertain": "{lang} (nicht sicher erkannt)",
+    "status_manual": "{lang} (manuell gewählt)",
+    "status_system": "{lang} (automatisch)"
   }
 }

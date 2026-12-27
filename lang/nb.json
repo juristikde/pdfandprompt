@@ -18,26 +18,26 @@
   },
   "upload": {
     "title": "Åpne fil",
-    "cta": "Klikk eller dra filen hit",
-    "sub": "PDF, bilde, tekst eller ZIP — flere filer er mulig",
+    "cta": "Klikk eller dra en fil hit",
+    "sub": "PDF, bilde, tekst eller ZIP — du kan velge flere filer",
     "privacy": "Filen blir på enheten din. Ingenting lastes opp.",
     "first_load": "Ved første bruk laster siden inn gjenkjenningsmotoren og språkdata. <strong>Filen din overføres ikke i den forbindelse.</strong>",
     "paste_clipboard": "Lim inn fra utklippstavlen"
   },
   "ocr_config": {
-    "title": "OCR-konfigurasjon",
+    "title": "OCR-innstillinger",
     "language_label": "Språk",
     "language_placeholder": "Søk språk…",
-    "page_range_toggle": "Sideområde",
+    "page_range_toggle": "Sideintervall",
     "page_range_placeholder": "f.eks. 1,3,5-7",
     "advanced_toggle": "Avanserte innstillinger",
     "image_enhancement": "Bildeforbedring",
     "image_enhancement_sub": "Optimaliser kontrasten",
     "parallel_mode": "Parallellmodus",
     "parallel_mode_sub": "Flere sider samtidig",
-    "pages_at_once": "Sider samtidig",
+    "pages_at_once": "Antall sider samtidig",
     "ocr_only": "Bare OCR (ignorer tekstlaget)",
-    "fast_mode": "Rask modus"
+    "fast_mode": "Hurtigmodus"
   },
   "ocr_run": {
     "button": "Les ut tekst",
@@ -62,7 +62,7 @@
   "page_nav": {
     "page": "Side",
     "of": "av",
-    "directory": "Katalog",
+    "directory": "Innhold",
     "scroll_to_image": "Til bildet",
     "scroll_to_text": "Til teksten",
     "copy_page": "Kopier side"
@@ -75,7 +75,7 @@
     "settings_label": "Innstillinger",
     "all_chars": "Alle tegn",
     "char_limit": "Tegngrense",
-    "page_range": "Sideområde",
+    "page_range": "Sideintervall",
     "page_range_placeholder": "f.eks. 1,3-5",
     "apply": "Bruk",
     "copy_ocr": "Kopier tekst",
@@ -107,20 +107,20 @@
     "no_clipboard_image": "Utklippstavlen inneholder verken bilde, PDF eller tekst.",
     "no_question": "Skriv inn et spørsmål først.",
     "mic_denied": "Tilgang til mikrofonen ble avslått.",
-    "no_speech": "Intet talesignal registrert.",
+    "no_speech": "Ingen tale registrert.",
     "clipboard_failed": "Kopiering til utklippstavlen mislyktes.",
     "binary_file": "{name}: ingen lesbar tekstfil (binærdata).",
     "text_too_large": "{name}: tekstfilen er for stor (maks. 20 MB)."
   },
   "ocr_progress": {
     "initializing": "Initialiserer…",
-    "running": "OCR kjører… Side",
+    "running": "OCR kjører… side",
     "done": "Ferdig ✓"
   },
   "clipboard": {
     "copied": "Kopiert til utklippstavlen",
     "copied_short": "kopiert",
-    "paste_hint": "Lim nå inn i en hvilken som helst KI"
+    "paste_hint": "Lim den inn i en KI etter eget valg nå"
   },
   "clipboard_paste": {
     "file_added": "Lagt til fra utklippstavlen",
@@ -134,9 +134,9 @@
     "step_label": "Trinn {current} av {total}",
     "pre_ocr": {
       "upload_title": "Åpne fil",
-      "upload_desc": "Åpne en <strong>PDF-fil</strong>, et <strong>bilde</strong> eller en <strong>ZIP-fil</strong> — filen blir på enheten din, ingenting lastes opp. Eller klikk på <strong>„Lim inn fra utklippstavlen“</strong> for å hente et kopiert bilde/PDF eller direkte klartekst.",
-      "config_title": "OCR-konfigurasjon",
-      "config_desc": "Still inn <strong>språk</strong>, sideområde og alternativer.",
+      "upload_desc": "Åpne en <strong>PDF-fil</strong>, et <strong>bilde</strong> eller en <strong>ZIP-fil</strong> — filen blir på enheten din, ingenting lastes opp. Eller klikk på <strong>«Lim inn fra utklippstavlen»</strong> for å bruke et kopiert bilde/en PDF eller ren tekst direkte.",
+      "config_title": "OCR-innstillinger",
+      "config_desc": "Still inn <strong>språk</strong>, sideintervall og innstillinger.",
       "run_title": "Les ut tekst",
       "run_desc": "Klikk på <strong>Les ut tekst</strong>. Gjenkjenningen kjører på enheten din."
     },
@@ -144,9 +144,9 @@
       "new_ocr_title": "Nytt dokument",
       "new_ocr_desc": "Tilbakestiller appen for et nytt dokument.",
       "nav_title": "Navigasjonslinje",
-      "nav_desc": "Naviger med pilene. ↑ Bilde, ↓ Tekst. Kopieringsikonet kopierer den aktuelle siden.",
+      "nav_desc": "Naviger med pilene. ↑ bilde, ↓ tekst. Kopieringsikonet kopierer den aktuelle siden.",
       "panel_title": "Promptbibliotek",
-      "panel_desc": "Åpner til høyre en meny med alle verktøy: kopier, oversett, spør, oppsummer. Siden glir mykt til venstre til siden og forblir ved siden av den fortsatt rullbar og brukbar. Resultater havner som ferdig prompt på utklippstavlen — lim den bare inn i en hvilken som helst KI."
+      "panel_desc": "Åpner en meny på høyre side med alle verktøy: kopier, oversett, spør, oppsummer. Siden glir mykt mot venstre og kan fortsatt rulles og brukes ved siden av den. Resultater havner som ferdig prompt på utklippstavlen — lim den bare inn i en KI etter eget valg."
     },
     "post_ocr_mobile": {
       "new_ocr_title": "Nytt dokument",
@@ -158,11 +158,11 @@
     },
     "menu_help": {
       "settings_title": "Innstillinger",
-      "settings_desc": "Still inn tegngrense og sideområde.",
-      "grid_title": "Handlingsfliser",
-      "grid_desc": "Trykk på en flis — umiddelbar handling eller inndatafelt nederst. Stjernen i hjørnet fester favoritter i begynnelsen.",
-      "bottom_title": "Inndata",
-      "bottom_desc": "Inndatafelt for spørsmål eller målspråk vises her.",
+      "settings_desc": "Still inn tegngrense og sideintervall.",
+      "grid_title": "Handlingsfelt",
+      "grid_desc": "Trykk på et felt — umiddelbar handling eller inntastingsfelt nederst. Stjernen i hjørnet fester favoritter øverst.",
+      "bottom_title": "Inntasting",
+      "bottom_desc": "Inntastingsfelt for spørsmål eller målspråk vises her.",
       "fab_title": "Lukk menyen",
       "fab_desc": "Et nytt klikk/trykk lukker menyen."
     }
@@ -284,7 +284,7 @@
       },
       "keywords": {
         "label": "Nøkkelord",
-        "desc": "Trekk ut toppnøkkelord og fagtermer.",
+        "desc": "Trekk ut de viktigste nøkkelordene og fagtermene.",
         "prompt": "Trekk ut de 10 viktigste nøkkelordene og kjernebegrepene fra denne utleste teksten. List dem med en kort forklaring."
       },
       "timeline": {
@@ -309,7 +309,7 @@
       },
       "questions": {
         "label": "Utled spørsmål",
-        "desc": "Avslør uavklarte spørsmål og motsetninger.",
+        "desc": "Vis uavklarte spørsmål og motsetninger.",
         "prompt": "Hvilke åpne spørsmål, uklarheter eller motsetninger finner du i denne teksten? List dem alle."
       },
       "glossary": {
@@ -360,7 +360,7 @@
       "supplier": {
         "label": "Leverandørsammenligning",
         "desc": "Sammenlign leverandører og betingelser.",
-        "prompt": "Lag ut fra leverandørene, prisene og betingelsene som nevnes i dette dokumentet en sammenligningstabell for beslutningstaking."
+        "prompt": "Lag ut fra leverandørene, prisene og betingelsene som nevnes i dette dokumentet en sammenligningstabell som beslutningsgrunnlag."
       },
       "contract": {
         "label": "Kontroller kontrakt",
@@ -400,7 +400,7 @@
       "present": {
         "label": "Presentasjon",
         "desc": "Utled presentasjonsstruktur.",
-        "prompt": "Lag en disposisjon for en presentasjon (5–7 slides) basert på dette dokumentet med tittel, kjernebudskap og visualiseringsforslag."
+        "prompt": "Lag en disposisjon for en presentasjon (5–7 lysbilder) basert på dette dokumentet med tittel, kjernebudskap og visualiseringsforslag."
       },
       "minutes": {
         "label": "Lag referat",
@@ -469,8 +469,12 @@
     }
   },
   "lang_hint": {
-    "auto_applied": "{lang} ble gjenkjent og brukt til innlesing. Du kan endre språket når som helst.",
+    "auto_applied": "{lang} ble gjenkjent og brukes til innlesingen. Du kan endre språket når som helst.",
     "uncertain": "Språket kunne ikke gjenkjennes sikkert. {lang} brukes.",
-    "dismiss": "Ikke nå"
+    "dismiss": "Ikke nå",
+    "status_auto": "{lang} (gjenkjent automatisk)",
+    "status_uncertain": "{lang} (gjenkjenningen er usikker)",
+    "status_manual": "{lang} (valgt manuelt)",
+    "status_system": "{lang} (automatisk)"
   }
 }

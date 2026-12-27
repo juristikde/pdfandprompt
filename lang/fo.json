@@ -5,7 +5,7 @@
     "lang_name": "Føroyskt",
     "select_label": "FO",
     "answer_in_language": "Tú svarar altíð á føroyskum.",
-    "ocr_page_label": "OCR síða",
+    "ocr_page_label": "OCR-síða",
     "text_chip": "Tekstfíla",
     "clipboard_chip": "Klippiborð"
   },
@@ -19,30 +19,30 @@
   "upload": {
     "title": "Opna fílu",
     "cta": "Klikka ella drag eina fílu higar",
-    "sub": "PDF, mynd, tekstur ella ZIP — fleiri fílur eru møguligar",
-    "privacy": "Fílan verður á tínum teldli. Einki verður latið upp.",
-    "first_load": "Fyrstu ferð, ið tað verður brúkt, heintar síðan kennimotorin og máldata. <strong>Tín fíla verður ikki send í tilgongdini.</strong>",
+    "sub": "PDF, mynd, tekstur ella ZIP — tú kanst velja fleiri fílur",
+    "privacy": "Fílan verður á tínum tóli. Einki verður latið upp.",
+    "first_load": "Fyrstu ferð, ið tað verður brúkt, heintar síðan kennimotorin og máldata. <strong>Tín fíla verður ikki send í hesum sambandi.</strong>",
     "paste_clipboard": "Set inn frá klippiborðinum"
   },
   "ocr_config": {
-    "title": "OCR uppseting",
+    "title": "OCR-innstillingar",
     "language_label": "Mál",
     "language_placeholder": "Leita eftir máli…",
-    "page_range_toggle": "Síðuøki",
+    "page_range_toggle": "Síðubil",
     "page_range_placeholder": "t.d. 1,3,5-7",
-    "advanced_toggle": "Víðkaðar innstillingar",
+    "advanced_toggle": "Ítarligar innstillingar",
     "image_enhancement": "Myndbøting",
     "image_enhancement_sub": "Optimera kontrast",
-    "parallel_mode": "Parallellur háttur",
+    "parallel_mode": "Samhliða modus",
     "parallel_mode_sub": "Fleiri síður í senn",
-    "pages_at_once": "Síður í senn",
+    "pages_at_once": "Tal av síðum í senn",
     "ocr_only": "Bert OCR (hunsa tekstlagið)",
-    "fast_mode": "Skjótur háttur"
+    "fast_mode": "Skjótur modus"
   },
   "ocr_run": {
-    "button": "Les tekst",
+    "button": "Les tekst út",
     "running": "Koyrir…",
-    "hint": "Opna fílu, síðan les tekst"
+    "hint": "Opna fílu, síðan les tekst út"
   },
   "loading": {
     "did_you_know": "Visti tú?",
@@ -62,7 +62,7 @@
   "page_nav": {
     "page": "Síða",
     "of": "av",
-    "directory": "Skrá",
+    "directory": "Innihaldsyvirlit",
     "scroll_to_image": "Til myndina",
     "scroll_to_text": "Til tekstin",
     "copy_page": "Avrita síðu"
@@ -75,56 +75,56 @@
     "settings_label": "Innstillingar",
     "all_chars": "Øll tekn",
     "char_limit": "Teknmark",
-    "page_range": "Síðuøki",
+    "page_range": "Síðubil",
     "page_range_placeholder": "t.d. 1,3-5",
-    "apply": "Nýt",
+    "apply": "Brúk",
     "copy_ocr": "Avrita tekst",
     "translate": "Umset",
-    "translate_lang_placeholder": "Málmál (t.d. enskt)",
+    "translate_lang_placeholder": "Málið at umseta til (t.d. enskt)",
     "translate_copy": "Umset og avrita",
     "summary": "Samandráttur",
-    "structure": "Bygnaður",
+    "structure": "Skipan",
     "ask_question": "Set spurning",
     "question_label": "Spurningur",
     "question_placeholder": "Tín spurningur…",
     "calc_and_copy": "Svara og avrita",
     "copied": "Avritað ✓",
-    "settings_applied": "Innstillingar nýttar",
+    "settings_applied": "Innstillingarnar eru brúktar",
     "all": "Øll"
   },
   "menu": {
     "hint": "Vel gerð",
-    "close": "Lat menyina aftur",
+    "close": "Lat valmyndina aftur",
     "help_btn": "Hjálp"
   },
   "file_list": {
-    "move_up": "Upp",
-    "move_down": "Niður",
+    "move_up": "Flyt upp",
+    "move_down": "Flyt niður",
     "delete": "Strika"
   },
   "errors": {
-    "no_file": "Opna fyrst eina fílu, takk.",
+    "no_file": "Opna fyrst eina fílu.",
     "no_clipboard_image": "Klippiborðið inniheldur onga mynd, PDF ella tekst.",
-    "no_question": "Skriva fyrst ein spurning, takk.",
+    "no_question": "Skriva fyrst ein spurning.",
     "mic_denied": "Atgongd til mikrofon noktað.",
-    "no_speech": "Einki talumerki funnið.",
+    "no_speech": "Einki tal funnið.",
     "clipboard_failed": "Avritan til klippiborðið miseydnaðist.",
     "binary_file": "{name}: ikki ein lesilig tekstfíla (binær dátur).",
     "text_too_large": "{name}: tekstfílan er ov stór (í mesta lagi 20 MB)."
   },
   "ocr_progress": {
     "initializing": "Byrjar…",
-    "running": "OCR koyrir… Síða",
+    "running": "OCR koyrir… síða",
     "done": "Liðugt ✓"
   },
   "clipboard": {
     "copied": "Avritað til klippiborðið",
     "copied_short": "avritað",
-    "paste_hint": "Set nú inn í eina hvørja KI"
+    "paste_hint": "Set tað nú inn í eina KI eftir egnum vali"
   },
   "clipboard_paste": {
     "file_added": "Lagt afturat frá klippiborðinum",
-    "empty": "Klippiborðið inniheldur einki stuðlað innihald.",
+    "empty": "Klippiborðið inniheldur einki innihald, sum verður stuðlað.",
     "text_file_name": "klippiborð.txt"
   },
   "tutorial": {
@@ -134,37 +134,37 @@
     "step_label": "Stig {current} av {total}",
     "pre_ocr": {
       "upload_title": "Opna fílu",
-      "upload_desc": "Opna eina <strong>PDF-fílu</strong>, eina <strong>mynd</strong> ella eina <strong>ZIP-fílu</strong> — fílan verður á tínum teldli, einki verður latið upp. Ella klikka á <strong>„Set inn frá klippiborðinum“</strong> fyri at taka eina avritaða mynd/PDF ella reinan tekst beinleiðis.",
-      "config_title": "OCR uppseting",
-      "config_desc": "Set <strong>mál</strong>, síðuøki og møguleikar.",
-      "run_title": "Les tekst",
-      "run_desc": "Klikka á <strong>Les tekst</strong>. Kenningin koyrir á tínum teldli."
+      "upload_desc": "Opna eina <strong>PDF-fílu</strong>, eina <strong>mynd</strong> ella eina <strong>ZIP-fílu</strong> — fílan verður á tínum tóli, einki verður latið upp. Ella klikka á <strong>„Set inn frá klippiborðinum“</strong> fyri at nýta eina avritaða mynd/PDF ella reinan tekst beinleiðis.",
+      "config_title": "OCR-innstillingar",
+      "config_desc": "Still <strong>mál</strong>, síðubil og innstillingar.",
+      "run_title": "Les tekst út",
+      "run_desc": "Klikka á <strong>Les tekst út</strong>. Kenningin koyrir á tínum tóli."
     },
     "post_ocr_desktop": {
       "new_ocr_title": "Nýtt skjal",
       "new_ocr_desc": "Endursetur appina til eitt nýtt skjal.",
       "nav_title": "Navigatiónslista",
-      "nav_desc": "Navigera við pílunum. ↑ Mynd, ↓ Tekstur. Avritanar-íkon avritar núverandi síðu.",
+      "nav_desc": "Navigera við pílunum. ↑ mynd, ↓ tekstur. Avritanartáknið avritar núverandi síðu.",
       "panel_title": "Prompt-savn",
-      "panel_desc": "Opnar eina meny høgrumegin við øllum amboðum: avrita, umseta, spyrja, gera samandrátt. Síðan skriður mjúkliga til vinstru og verður verandi við síðuna av, framvegis skrollbar og nýtilig. Úrslit enda sum liðugt prompt í klippiborðinum — set tað inn í eina hvørja KI."
+      "panel_desc": "Opnar eina valmynd høgrumegin við øllum amboðum: avrita, umseta, spyrja, gera samandrátt. Síðan skriður mjúkliga til vinstru og kann framvegis skrollast og nýtast við síðuna av henni. Úrslit enda sum liðugt prompt í klippiborðinum — set tað inn í eina KI eftir egnum vali."
     },
     "post_ocr_mobile": {
       "new_ocr_title": "Nýtt skjal",
       "new_ocr_desc": "Endursetur appina.",
       "nav_title": "Navigatiónslista",
-      "nav_desc": "Pílar til navigatión, avritanar-íkon til núverandi síðu.",
+      "nav_desc": "Pílar til navigatión, avritanartákn til núverandi síðu.",
       "fab_title": "Prompt-savn",
       "fab_desc": "Opnar prompt-savnið við øllum amboðum og innstillingum."
     },
     "menu_help": {
       "settings_title": "Innstillingar",
-      "settings_desc": "Set teknmark og síðuøki.",
-      "grid_title": "Gerðarflísar",
-      "grid_desc": "Trýst á eina flís — beinanvegin gerð ella innsláttarøki niðri. Stjørnan í horninum festir eftirlíkindi í byrjanini.",
+      "settings_desc": "Still teknmark og síðubil.",
+      "grid_title": "Gerðarreitir",
+      "grid_desc": "Trýst á ein reit — beinanvegin gerð ella innsláttarreitur niðri. Stjørnan í horninum festir yndisgerðir ovast.",
       "bottom_title": "Innsláttur",
-      "bottom_desc": "Innsláttarøkir til spurning ella málmál koma fram her.",
-      "fab_title": "Lat menyina aftur",
-      "fab_desc": "Eitt klikk/trýst afturat letur menyina aftur."
+      "bottom_desc": "Innsláttarreitir til spurning ella málið at umseta til koma fram her.",
+      "fab_title": "Lat valmyndina aftur",
+      "fab_desc": "Eitt klikk/trýst afturat letur valmyndina aftur."
     }
   },
   "ocr_languages": {
@@ -254,9 +254,9 @@
   },
   "library": {
     "categories": {
-      "Grundfunktionen": "Grundvirkni",
+      "Grundfunktionen": "Grundgerðir",
       "Analyse": "Greining",
-      "Wirtschaft": "Vinna",
+      "Wirtschaft": "Vinnulív",
       "Recht & Verträge": "Lóg og sáttmálar",
       "Kommunikation": "Samskifti",
       "Aufbereitung": "Viðgerð"
@@ -275,8 +275,8 @@
         "desc": "Ger ein kompaktan samandrátt av skjalinum."
       },
       "structure": {
-        "label": "Bygnaður",
-        "desc": "Ger innihaldsyvirlit og bygnað av tekstinum."
+        "label": "Skipan",
+        "desc": "Ger innihaldsyvirlit og skipan av tekstinum."
       },
       "question": {
         "label": "Set spurning",
@@ -284,18 +284,18 @@
       },
       "keywords": {
         "label": "Lyklaorð",
-        "desc": "Tak út topp-lyklaorð og fakheiti.",
-        "prompt": "Tak út tey 10 týdningarmestu lyklaorðini og kjarnahugtøkini úr hesum lisna teksti. Skrá tey við stuttari frágreiðing."
+        "desc": "Tak út týdningarmestu lyklaorð og fakheiti.",
+        "prompt": "Tak út tey 10 týdningarmestu lyklaorðini og kjarnahugtøkini úr hesum lisna teksti. Skráset tey við stuttari frágreiðing."
       },
       "timeline": {
         "label": "Tíðarlinja",
-        "desc": "Øll dagfestingar og hendingar sum tíðarlinja.",
+        "desc": "Allar dagfestingar og hendingar sum tíðarlinja.",
         "prompt": "Ger eina kronologiska tíðarlinju av øllum hendingum, dagfestingum og freistum, ið verða nevnd í tekstinum."
       },
       "risks": {
         "label": "Váðagreining",
         "desc": "Eyðmerk váðar og ávaringarmerki.",
-        "prompt": "Greina henda tekst fyri váðar, ávaringarmerki og møguligar trupulleikar. Skrá tey raðað eftir álvarleika."
+        "prompt": "Greina henda tekst fyri váðar, ávaringarmerki og møguligar trupulleikar. Skráset tey raðað eftir álvarleika."
       },
       "entities": {
         "label": "Fólk og støð",
@@ -308,23 +308,23 @@
         "prompt": "Ger eina kenslugreining av hesum teksti. Eyðmerk tóna (positivan/negativan/neutralan), kenslur og metandi orðingar."
       },
       "questions": {
-        "label": "Útleitt spurningar",
-        "desc": "Avdúka óloystar spurningar og mótstríð.",
-        "prompt": "Hvørjar opnar spurningar, óvissur ella mótstríð finnur tú í hesum teksti? Skrá øll."
+        "label": "Leið út spurningar",
+        "desc": "Vís óloystar spurningar og mótstríð.",
+        "prompt": "Hvørjar opnar spurningar, óvissur ella mótstríð finnur tú í hesum teksti? Skráset allar."
       },
       "glossary": {
         "label": "Orðalisti",
-        "desc": "Frágreið fakheiti skiljandi.",
+        "desc": "Greið frá fakheitum á skiljandi hátt.",
         "prompt": "Ger eina orðalistu av øllum fakheitum og óvanligum orðingum í hesum teksti við einføldum frágreiðingum."
       },
       "invoice": {
         "label": "Kanna rokning",
         "desc": "Kanna rokningspostar og summur.",
-        "prompt": "Kanna hesa lisnu rokning: Stemma postar, nøgdir, eindarprísir og samlaða upphædd? Eru ósamsvar?"
+        "prompt": "Kanna hesa lisnu rokning: Stemma postar, nøgdir, eindarprísir og samlaða upphædd? Eru nakrar ósamsvaringar?"
       },
       "costs": {
         "label": "Kostnaðaruppgerð",
-        "desc": "Ger samandrátt av kostnaði skipað.",
+        "desc": "Ger samandrátt av kostnaði á skipaðan hátt.",
         "prompt": "Ger eina skipaða kostnaðaruppgerð úr hesum lisna teksti við bólkum, einstøkum postum og samlaðari summu."
       },
       "compare": {
@@ -348,44 +348,44 @@
         "prompt": "Meta hetta tilboð/henda sáttmála: Hvørji eru týdningarmestu treytirnar? Hvat er fyrimunur, hvat er vansin? Er samráðingarmøguleiki?"
       },
       "kpi": {
-        "label": "Tak út KPIs",
-        "desc": "Lykla-tøl og mát úr tekstinum.",
-        "prompt": "Tak út øll lykla-tøl (KPIs), mát og avriksvísarar úr hesum teksti og skipa tey eftir bólki."
+        "label": "Tak út KPI",
+        "desc": "Lykiltøl og mát úr tekstinum.",
+        "prompt": "Tak út øll lykiltøl (KPI), mát og avriksvísarar úr hesum teksti og skipa tey eftir bólki."
       },
       "taxes": {
-        "label": "Skattarelevansur",
+        "label": "Skattaávirkan",
         "desc": "Framhevja skattarelevant innihald.",
-        "prompt": "Eyðmerk allar skattarelevantar upplýsingar, kvittanir og postar í hesum skjali. Hvat kann dragast frá?"
+        "prompt": "Eyðmerk allar skattarelevantar upplýsingar, fylgiskjøl og postar í hesum skjali. Hvat kann dragast frá?"
       },
       "supplier": {
-        "label": "Veitara-samanbering",
+        "label": "Veitarasamanbering",
         "desc": "Samanber veitarar og treytir.",
-        "prompt": "Ger eina samanberingartalvu úr veitarum, prísum og treytum, ið verða nevnd í hesum skjali, til avgerðartøku."
+        "prompt": "Ger eina samanberingartalvu úr veitarum, prísum og treytum, ið verða nevnd í hesum skjali, sum grundarlag fyri avgerð."
       },
       "contract": {
         "label": "Kanna sáttmála",
         "desc": "Kanna sáttmálaákvæði og váðar.",
-        "prompt": "Greina henda sáttmála: Hvørji ákvæði eru óvanlig ella ófyrimun? Hvat eigi eg at geva serliga gætur? Eru fellur?"
+        "prompt": "Greina henda sáttmála: Hvørji ákvæði eru óvanlig ella til ófyrimunar? Hvat eigi eg at geva serliga gætur? Eru nakrar fellur?"
       },
       "clauses": {
         "label": "Tak út ákvæði",
-        "desc": "Skrá ákvæði, freistir og skyldur.",
-        "prompt": "Tak út øll týdningarmikil ákvæði, freistir, skyldur og rættindi úr hesum sáttmála og skrá tey greitt."
+        "desc": "Skráset ákvæði, freistir og skyldur.",
+        "prompt": "Tak út øll týdningarmikil ákvæði, freistir, skyldur og rættindi úr hesum sáttmála og skráset tey greitt."
       },
       "legal_sum": {
         "label": "Lógarsamandráttur",
-        "desc": "Frágreið lógarskjal á einføldum máli.",
-        "prompt": "Frágreið týdningarmikla innihaldið í hesum lógarskjali á einføldum, greiðum máli uttan fakjargon."
+        "desc": "Greið frá lógarskjali á einføldum máli.",
+        "prompt": "Greið frá týdningarmikla innihaldinum í hesum lógarskjali á einføldum, greiðum máli uttan fakjargon."
       },
       "deadlines": {
         "label": "Framhevja freistir",
-        "desc": "Tak út allar freistir.",
-        "prompt": "Skrá allar freistir, varandi, uppsagnarfreiistir og tíðarkritiskar dagfestingar í hesum skjali kronologiskt."
+        "desc": "Tak út allar freistir og gjaldsfreistir.",
+        "prompt": "Skráset allar freistir, gildistíðir, uppsagnarfreistir og tíðarkritiskar dagfestingar í hesum skjali kronologiskt."
       },
       "gdpr": {
         "label": "GDPR-kanning",
         "desc": "Kanna dátuverndarváðar.",
-        "prompt": "Kanna hetta skjal fyri GDPR-relevans: Hvørjar persónupplýsingar verða viðgjørdar? Eru dátuverndarváðar?"
+        "prompt": "Kanna hetta skjal viðvíkjandi GDPR: Hvørjar persónupplýsingar verða viðgjørdar? Eru dátuverndarváðar?"
       },
       "email": {
         "label": "Skriva teldupost",
@@ -399,8 +399,8 @@
       },
       "present": {
         "label": "Framsýning",
-        "desc": "Útleitt framsýningarbygnað.",
-        "prompt": "Ger eina skitsu til eina framsýning (5-7 glærur) grundað á hesum skjali við heiti, lykla-punktum og visualiseringstilráðingum."
+        "desc": "Leið út framsýningarskipan.",
+        "prompt": "Ger eitt yvirlit til eina framsýning (5–7 síður) grundað á hesum skjali við heiti, lykilpunktum og visualiseringstilráðingum."
       },
       "minutes": {
         "label": "Ger fundarfrágreiðing",
@@ -415,12 +415,12 @@
       "simplify": {
         "label": "Einfalda",
         "desc": "Endurorða tekst á einføldum máli.",
-        "prompt": "Endurskriva henda tekst á einføldum, greiðum máli (lesiligleika-vísari: skúlastig 8). Varðveit allar týdningarmiklar upplýsingar."
+        "prompt": "Endurskriva henda tekst á einføldum, greiðum máli (lesistig: 8. flokkur). Varðveit allar týdningarmiklar upplýsingar."
       },
       "bullet": {
         "label": "Punktir",
-        "desc": "Ger samandrátt av lykla-punktum sum punktum.",
-        "prompt": "Tak út týdningarmestu punktini úr hesum teksti og skrá tey sum stutt punktir (maks. 15 punktir)."
+        "desc": "Ger samandrátt av lykilpunktum sum punktum.",
+        "prompt": "Tak út týdningarmestu punktini úr hesum teksti og skráset tey sum stutt punktir (maks. 15 punktir)."
       },
       "table": {
         "label": "Ger talvu",
@@ -428,9 +428,9 @@
         "prompt": "Umvenda allar skipaðar upplýsingar (listar, samanberingar, data) úr hesum teksti til greiðar talvur."
       },
       "action": {
-        "label": "Ger-listi",
-        "desc": "Útleitt gerðarstig og uppgávur.",
-        "prompt": "Ger ein raðfestan ger-lista úr hesum skjali við konkretum gerðarstigum, ábyrgdarfólkum og freistum."
+        "label": "Uppgávulisti",
+        "desc": "Leið út gerðarstig og uppgávur.",
+        "prompt": "Ger ein raðfestan uppgávulista úr hesum skjali við konkretum gerðarstigum, ábyrgdarfólkum og freistum."
       },
       "faq": {
         "label": "Ger FAQ",
@@ -445,16 +445,16 @@
       "linkedin": {
         "label": "LinkedIn-postur",
         "desc": "Ger LinkedIn-post úr innihaldinum.",
-        "prompt": "Ger ein áhugaverdan LinkedIn-post (maks. 1300 tekn) grundað á lykla-punktunum í hesum skjali. Við 3 viðkomandi hashtaggum."
+        "prompt": "Ger ein áhugaverdan LinkedIn-post (maks. 1300 tekn) grundað á lykilpunktunum í hesum skjali. Við 3 viðkomandi hashtaggum."
       }
     },
     "dynamic": {
       "translate": {
         "prompt": "Umset tekstin niðanfyri síðu fyri síðu til {lang}.",
-        "prompt_no_lang": "Umset tekstin niðanfyri síðu fyri síðu til eitt hóskandi málmál.",
+        "prompt_no_lang": "Umset tekstin niðanfyri síðu fyri síðu til eitt hóskandi mál at umseta til.",
         "answer_in": "Tú svarar á hesum máli: {lang}.",
-        "answer_in_fallback": "Tú svarar á einum hóskandi málmáli.",
-        "target_fallback": "hóskandi málmál"
+        "answer_in_fallback": "Tú svarar á einum hóskandi máli at umseta til.",
+        "target_fallback": "hóskandi mál at umseta til"
       },
       "summary": {
         "prompt": "Ger ein umfatandi samandrátt av tekstinum niðanfyri."
@@ -469,8 +469,12 @@
     }
   },
   "lang_hint": {
-    "auto_applied": "{lang} varð kent aftur og nýtt til innlesing. Tú kanst altíð broyta málið.",
+    "auto_applied": "{lang} varð kent aftur og verður nýtt til innlesing. Tú kanst altíð broyta málið.",
     "uncertain": "Málið kundi ikki kennast aftur við vissu. {lang} verður nýtt.",
-    "dismiss": "Ikki nú"
+    "dismiss": "Ikki nú",
+    "status_auto": "{lang} (kent sjálvvirkt)",
+    "status_uncertain": "{lang} (kenningin er óviss)",
+    "status_manual": "{lang} (valt við hond)",
+    "status_system": "{lang} (sjálvvirkt)"
   }
 }

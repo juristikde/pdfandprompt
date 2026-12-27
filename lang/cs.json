@@ -18,10 +18,10 @@
   },
   "upload": {
     "title": "Otevřít soubor",
-    "cta": "Klikni nebo sem přetáhni soubor",
+    "cta": "Klikněte nebo sem přetáhněte soubor",
     "sub": "PDF, obrázek, text nebo ZIP — lze přidat více souborů",
-    "privacy": "Soubor zůstává na tvém zařízení. Nic se nenahrává.",
-    "first_load": "Při prvním použití stránka načte rozpoznávací engine a jazyková data. <strong>Tvůj soubor se při tom nepřenáší.</strong>",
+    "privacy": "Soubor zůstává na vašem zařízení. Nic se nenahrává.",
+    "first_load": "Při prvním použití stránka načte rozpoznávací engine a jazyková data. <strong>Váš soubor se při tom nepřenáší.</strong>",
     "paste_clipboard": "Vložit ze schránky"
   },
   "ocr_config": {
@@ -32,7 +32,7 @@
     "page_range_placeholder": "např. 1,3,5-7",
     "advanced_toggle": "Pokročilá nastavení",
     "image_enhancement": "Vylepšení obrazu",
-    "image_enhancement_sub": "Optimalizovat kontrast",
+    "image_enhancement_sub": "Optimalizace kontrastu",
     "parallel_mode": "Paralelní režim",
     "parallel_mode_sub": "Více stránek současně",
     "pages_at_once": "Stránek současně",
@@ -40,12 +40,12 @@
     "fast_mode": "Rychlý režim"
   },
   "ocr_run": {
-    "button": "Přečíst text",
+    "button": "Rozpoznat text",
     "running": "Probíhá…",
-    "hint": "Otevři soubor a pak přečti text"
+    "hint": "Otevřete soubor a pak rozpoznajte text"
   },
   "loading": {
-    "did_you_know": "Věděl jsi?",
+    "did_you_know": "Víte, že?",
     "facts": [
       "Chobotnice mají tři srdce.",
       "Med se nikdy nezkazí.",
@@ -62,7 +62,7 @@
   "page_nav": {
     "page": "Stránka",
     "of": "z",
-    "directory": "Adresář",
+    "directory": "Obsah",
     "scroll_to_image": "K obrázku",
     "scroll_to_text": "K textu",
     "copy_page": "Kopírovat stránku"
@@ -86,14 +86,14 @@
     "structure": "Struktura",
     "ask_question": "Položit otázku",
     "question_label": "Otázka",
-    "question_placeholder": "Tvoje otázka…",
+    "question_placeholder": "Vaše otázka…",
     "calc_and_copy": "Odpovědět a kopírovat",
     "copied": "Zkopírováno ✓",
     "settings_applied": "Nastavení použito",
     "all": "Vše"
   },
   "menu": {
-    "hint": "Vyber akci",
+    "hint": "Vyberte akci",
     "close": "Zavřít nabídku",
     "help_btn": "Nápověda"
   },
@@ -103,13 +103,13 @@
     "delete": "Smazat"
   },
   "errors": {
-    "no_file": "Nejprve prosím otevři soubor.",
+    "no_file": "Nejprve prosím otevřete soubor.",
     "no_clipboard_image": "Schránka neobsahuje obrázek, PDF ani text.",
-    "no_question": "Nejprve prosím zadej otázku.",
+    "no_question": "Nejprve prosím zadejte otázku.",
     "mic_denied": "Přístup k mikrofonu byl odepřen.",
     "no_speech": "Nebyl rozpoznán žádný hlasový signál.",
     "clipboard_failed": "Kopírování do schránky se nezdařilo.",
-    "binary_file": "{name}: nečitelný textový soubor (binární data).",
+    "binary_file": "{name}: není čitelný textový soubor (binární data).",
     "text_too_large": "{name}: textový soubor je příliš velký (max. 20 MB)."
   },
   "ocr_progress": {
@@ -120,7 +120,7 @@
   "clipboard": {
     "copied": "Zkopírováno do schránky",
     "copied_short": "zkopírováno",
-    "paste_hint": "Teď vlož do libovolné umělé inteligence"
+    "paste_hint": "Teď vložte do libovolné umělé inteligence"
   },
   "clipboard_paste": {
     "file_added": "Přidáno ze schránky",
@@ -134,17 +134,17 @@
     "step_label": "Krok {current} z {total}",
     "pre_ocr": {
       "upload_title": "Otevřít soubor",
-      "upload_desc": "Otevři <strong>soubor PDF</strong>, <strong>obrázek</strong> nebo <strong>soubor ZIP</strong> — soubor zůstává na tvém zařízení, nic se nenahrává. Nebo klikni na <strong>„Vložit ze schránky“</strong> a převezmi zkopírovaný obrázek/PDF nebo přímo prostý text.",
+      "upload_desc": "Otevřete <strong>soubor PDF</strong>, <strong>obrázek</strong> nebo <strong>soubor ZIP</strong> — soubor zůstává na vašem zařízení, nic se nenahrává. Nebo klikněte na <strong>„Vložit ze schránky“</strong> a převezměte zkopírovaný obrázek/PDF nebo přímo prostý text.",
       "config_title": "Konfigurace OCR",
-      "config_desc": "Nastav <strong>jazyk</strong>, rozsah stránek a možnosti.",
-      "run_title": "Přečíst text",
-      "run_desc": "Klikni na <strong>Přečíst text</strong>. Rozpoznávání běží na tvém zařízení."
+      "config_desc": "Nastavte <strong>jazyk</strong>, rozsah stránek a možnosti.",
+      "run_title": "Rozpoznat text",
+      "run_desc": "Klikněte na <strong>Rozpoznat text</strong>. Rozpoznávání běží na vašem zařízení."
     },
     "post_ocr_desktop": {
       "new_ocr_title": "Nový dokument",
       "new_ocr_desc": "Resetuje aplikaci pro nový dokument.",
       "nav_title": "Navigační lišta",
-      "nav_desc": "Naviguj šipkami. ↑ obrázek, ↓ text. Ikona kopírování zkopíruje aktuální stránku.",
+      "nav_desc": "Navigujte šipkami. ↑ obrázek, ↓ text. Ikona kopírování zkopíruje aktuální stránku.",
       "panel_title": "Knihovna promptů",
       "panel_desc": "Otevře vpravo nabídku se všemi nástroji: kopírování, překlad, otázky, shrnutí. Stránka se plynule posune doleva a vedle ní ji lze dál posouvat a ovládat. Výsledky se uloží jako hotový prompt do schránky — stačí je vložit do libovolné umělé inteligence."
     },
@@ -158,9 +158,9 @@
     },
     "menu_help": {
       "settings_title": "Nastavení",
-      "settings_desc": "Nastav limit znaků a rozsah stránek.",
+      "settings_desc": "Nastavte limit znaků a rozsah stránek.",
       "grid_title": "Dlaždice akcí",
-      "grid_desc": "Klepni na dlaždici — okamžitá akce nebo vstupní pole dole. Hvězdička v rohu připne oblíbené na začátek.",
+      "grid_desc": "Klepněte na dlaždici — okamžitá akce nebo vstupní pole dole. Hvězdička v rohu připne oblíbené na začátek.",
       "bottom_title": "Zadávání",
       "bottom_desc": "Zde se zobrazí vstupní pole pro otázku nebo cílový jazyk.",
       "fab_title": "Zavřít nabídku",
@@ -308,7 +308,7 @@
         "prompt": "Proveď analýzu nálady tohoto textu. Urči tón (pozitivní/negativní/neutrální), emoce a hodnotící formulace."
       },
       "questions": {
-        "label": "Odvodit otázky",
+        "label": "Otevřené otázky",
         "desc": "Odhalit nevyjasněné otázky a rozpory.",
         "prompt": "Jaké otevřené otázky, nejasnosti nebo rozpory v tomto textu najdeš? Vypiš všechny."
       },
@@ -365,7 +365,7 @@
       "contract": {
         "label": "Zkontrolovat smlouvu",
         "desc": "Zkontrolovat smluvní klauzule a rizika.",
-        "prompt": "Analyzuj tuto smlouvu: které klauzule jsou neobvyklé nebo nevýhodné? Na co bych si měl dát zvláštní pozor? Jsou tam nějaké nástrahy?"
+        "prompt": "Analyzuj tuto smlouvu: které klauzule jsou neobvyklé nebo nevýhodné? Na co je třeba dát zvláštní pozor? Jsou tam nějaké nástrahy?"
       },
       "clauses": {
         "label": "Extrahovat klauzule",
@@ -399,7 +399,7 @@
       },
       "present": {
         "label": "Prezentace",
-        "desc": "Odvodit strukturu prezentace.",
+        "desc": "Připravit strukturu prezentace.",
         "prompt": "Vytvoř osnovu prezentace (5-7 snímků) na základě tohoto dokumentu s názvem, klíčovými sděleními a návrhy vizualizace."
       },
       "minutes": {
@@ -429,7 +429,7 @@
       },
       "action": {
         "label": "Seznam úkolů",
-        "desc": "Odvodit kroky a úkoly.",
+        "desc": "Určit kroky a úkoly.",
         "prompt": "Vytvoř z tohoto dokumentu prioritizovaný seznam úkolů s konkrétními kroky, odpovědnými osobami a lhůtami."
       },
       "faq": {
@@ -469,8 +469,12 @@
     }
   },
   "lang_hint": {
-    "auto_applied": "Rozpoznaný jazyk: {lang}. Text byl načten v tomto jazyce. Jazyk můžeš kdykoli změnit.",
+    "auto_applied": "Rozpoznaný jazyk: {lang}. Text byl načten v tomto jazyce. Jazyk můžete kdykoli změnit.",
     "uncertain": "Jazyk se nepodařilo spolehlivě rozpoznat. Použije se {lang}.",
-    "dismiss": "Teď ne"
+    "dismiss": "Teď ne",
+    "status_auto": "{lang} (rozpoznáno automaticky)",
+    "status_uncertain": "{lang} (rozpoznání není jisté)",
+    "status_manual": "{lang} (zvoleno ručně)",
+    "status_system": "{lang} (automaticky)"
   }
 }

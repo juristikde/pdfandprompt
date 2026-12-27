@@ -17,7 +17,7 @@
     "help": "Cabhair"
   },
   "upload": {
-    "title": "Comhad a oscailt",
+    "title": "Oscail comhad",
     "cta": "Cliceáil nó tarraing comhad anseo",
     "sub": "PDF, íomhá, téacs nó ZIP — is féidir níos mó ná comhad amháin a roghnú",
     "privacy": "Fanann an comhad ar do ghléas. Ní uaslódáiltear aon rud.",
@@ -25,7 +25,7 @@
     "paste_clipboard": "Greamaigh ón ngearrthaisce"
   },
   "ocr_config": {
-    "title": "Cumraíocht OCR",
+    "title": "Socruithe OCR",
     "language_label": "Teanga",
     "language_placeholder": "Cuardaigh teanga…",
     "page_range_toggle": "Raon leathanach",
@@ -47,9 +47,9 @@
   "loading": {
     "did_you_know": "An raibh a fhios agat?",
     "facts": [
-      "Tá trí chroí ag ochtapas.",
-      "Ní théann mil as dáta riamh.",
-      "Is uisce 73% den inchinn.",
+      "Tá trí chroí ag ochtapais.",
+      "Ní mhilleann mil riamh.",
+      "Is uisce é 73% den inchinn.",
       "Éiríonn flamingónna bándearg mar gheall ar a mbia.",
       "Blaisíonn féileacáin lena gcosa.",
       "Tá tintreach níos teo ná dromchla na gréine.",
@@ -62,7 +62,7 @@
   "page_nav": {
     "page": "Leathanach",
     "of": "de",
-    "directory": "Eolaire",
+    "directory": "Clár ábhair",
     "scroll_to_image": "Go dtí an íomhá",
     "scroll_to_text": "Go dtí an téacs",
     "copy_page": "Cóipeáil an leathanach"
@@ -120,7 +120,7 @@
   "clipboard": {
     "copied": "Cóipeáilte chuig an ngearrthaisce",
     "copied_short": "cóipeáilte",
-    "paste_hint": "Greamaigh anois in aon IS"
+    "paste_hint": "Greamaigh anois in aon IS é"
   },
   "clipboard_paste": {
     "file_added": "Curtha leis ón ngearrthaisce",
@@ -133,10 +133,10 @@
     "finish": "Críochnaithe ✓",
     "step_label": "Céim {current} de {total}",
     "pre_ocr": {
-      "upload_title": "Comhad a oscailt",
+      "upload_title": "Oscail comhad",
       "upload_desc": "Oscail <strong>comhad PDF</strong>, <strong>íomhá</strong> nó <strong>comhad ZIP</strong> — fanann an comhad ar do ghléas, ní uaslódáiltear aon rud. Nó cliceáil ar <strong>“Greamaigh ón ngearrthaisce”</strong> chun íomhá/PDF cóipeáilte nó téacs simplí a ghlacadh go díreach.",
-      "config_title": "Cumraíocht OCR",
-      "config_desc": "Socraigh <strong>teanga</strong>, raon leathanach agus roghanna.",
+      "config_title": "Socruithe OCR",
+      "config_desc": "Socraigh an <strong>teanga</strong>, an raon leathanach agus na roghanna.",
       "run_title": "Léigh an téacs",
       "run_desc": "Cliceáil ar <strong>Léigh an téacs</strong>. Ritheann an t-aitheantas ar do ghléas."
     },
@@ -145,22 +145,22 @@
       "new_ocr_desc": "Athshocraíonn sé an aip le haghaidh doiciméad nua.",
       "nav_title": "Barra nascleanúna",
       "nav_desc": "Déan nascleanúint leis na saigheada. ↑ Íomhá, ↓ Téacs. Cóipeálann an deilbhín cóipeála an leathanach reatha.",
-      "panel_title": "Leabharlann leid",
-      "panel_desc": "Osclaíonn sé roghchlár ar dheis leis na huirlisí go léir: cóipeáil, aistriú, ceistiú, achoimriú. Sleamhnaíonn an leathanach go réidh ar chlé agus fanann sé in aice leis, fós in-scrollaithe agus inúsáidte. Críochnaíonn torthaí mar leid chríochnaithe sa ghearrthaisce — greamaigh in aon IS é."
+      "panel_title": "Leabharlann prompt",
+      "panel_desc": "Osclaíonn sé roghchlár ar dheis leis na huirlisí go léir: cóipeáil, aistriú, ceistiú, achoimriú. Sleamhnaíonn an leathanach go réidh ar chlé agus fanann sé in aice leis, agus is féidir fós scrollú agus é a úsáid. Críochnaíonn torthaí mar prompt críochnaithe sa ghearrthaisce — greamaigh in aon IS é."
     },
     "post_ocr_mobile": {
       "new_ocr_title": "Doiciméad nua",
       "new_ocr_desc": "Athshocraíonn sé an aip.",
       "nav_title": "Barra nascleanúna",
       "nav_desc": "Saigheada le haghaidh nascleanúna, deilbhín cóipeála don leathanach reatha.",
-      "fab_title": "Leabharlann leid",
-      "fab_desc": "Osclaíonn sé leabharlann na leid leis na huirlisí agus na socruithe go léir."
+      "fab_title": "Leabharlann prompt",
+      "fab_desc": "Osclaíonn sé leabharlann prompt leis na huirlisí agus na socruithe go léir."
     },
     "menu_help": {
       "settings_title": "Socruithe",
-      "settings_desc": "Socraigh teorainn carachtar agus raon leathanach.",
+      "settings_desc": "Socraigh an teorainn carachtar agus an raon leathanach.",
       "grid_title": "Tíleanna gníomhaíochta",
-      "grid_desc": "Tapáil tíl — gníomh láithreach nó réimse ionchuir thíos. Pinneann an réalta sa chúinne ceanáin ag an tús.",
+      "grid_desc": "Tapáil tíl — gníomh láithreach nó réimse ionchuir thíos. Pinneann an réalta sa chúinne na cinn is fearr leat ag an tús.",
       "bottom_title": "Ionchur",
       "bottom_desc": "Feictear réimsí ionchuir don cheist nó don teanga sprice anseo.",
       "fab_title": "Dún an roghchlár",
@@ -295,20 +295,20 @@
       "risks": {
         "label": "Anailís riosca",
         "desc": "Aithin rioscaí agus comharthaí rabhaidh.",
-        "prompt": "Déan anailís ar an téacs seo le haghaidh rioscaí, comharthaí rabhaidh agus fadhbanna féideartha. Liostaigh iad in ord déine."
+        "prompt": "Déan anailís ar an téacs seo chun rioscaí, comharthaí rabhaidh agus fadhbanna féideartha a aithint. Liostaigh iad in ord déine."
       },
       "entities": {
         "label": "Daoine & áiteanna",
         "desc": "Bain gníomhaithe agus áiteanna as an téacs.",
-        "prompt": "Bain gach duine, cuideachta, áit agus institiúid a luaitear as an téacs léite seo amach lena gcomhthéacs faoi seach."
+        "prompt": "Bain gach duine, cuideachta, áit agus institiúid a luaitear sa téacs léite seo amach lena gcomhthéacs faoi seach."
       },
       "sentiment": {
-        "label": "Anailís meon",
-        "desc": "Déan anailís ar thon agus meon an téacs.",
-        "prompt": "Déan anailís meon ar an téacs seo. Aithin ton (dearfach/diúltach/neodrach), mothúcháin agus foclaíocht luachála."
+        "label": "Anailís ar an meon",
+        "desc": "Déan anailís ar thon agus ar mheon an téacs.",
+        "prompt": "Déan anailís ar mheon an téacs seo. Aithin ton (dearfach/diúltach/neodrach), mothúcháin agus foclaíocht luachála."
       },
       "questions": {
-        "label": "Díorthaigh ceisteanna",
+        "label": "Ceisteanna oscailte",
         "desc": "Nocht ceisteanna gan réiteach & contrárthachtaí.",
         "prompt": "Cad iad na ceisteanna oscailte, na héiginnteachtaí nó na contrárthachtaí a fhaigheann tú sa téacs seo? Liostaigh iad go léir."
       },
@@ -330,7 +330,7 @@
       "compare": {
         "label": "Comparáid praghsanna",
         "desc": "Cuir praghsanna i gcomparáid le praghsanna margaidh.",
-        "prompt": "Cruthaigh comparáid praghsanna de na táirgí nó seirbhísí a luaitear sa téacs seo. Cuardaigh praghsanna margaidh reatha ar an idirlíon agus cruthaigh comparáid le diallais i % agus €."
+        "prompt": "Cruthaigh comparáid praghsanna de na táirgí nó seirbhísí a luaitear sa téacs seo. Cuardaigh praghsanna margaidh reatha ar an idirlíon agus cruthaigh comparáid le difríochtaí i % agus €."
       },
       "budget": {
         "label": "Plean buiséid",
@@ -399,7 +399,7 @@
       },
       "present": {
         "label": "Cur i láthair",
-        "desc": "Díorthaigh struchtúr cur i láthair.",
+        "desc": "Ullmhaigh struchtúr cur i láthair.",
         "prompt": "Cruthaigh imlíne do chur i láthair (5-7 sleamhnán) bunaithe ar an doiciméad seo le teideal, príomhphointí agus moltaí amharcléirithe."
       },
       "minutes": {
@@ -429,18 +429,18 @@
       },
       "action": {
         "label": "Liosta le déanamh",
-        "desc": "Díorthaigh céimeanna gníomhaíochta agus tascanna.",
+        "desc": "Bailigh céimeanna gníomhaíochta agus tascanna.",
         "prompt": "Cruthaigh liosta le déanamh tosaíochta ón doiciméad seo le céimeanna gníomhaíochta nithiúla, daoine freagracha agus spriocdhátaí."
       },
       "faq": {
-        "label": "Cruthaigh FAQ",
-        "desc": "Cruthaigh FAQ ó ábhar an doiciméid.",
-        "prompt": "Cruthaigh rannóg FAQ ón doiciméad seo leis na 10 gceist is coitianta agus freagraí beachta."
+        "label": "Cruthaigh ceisteanna coitianta",
+        "desc": "Cruthaigh ceisteanna coitianta ó ábhar an doiciméid.",
+        "prompt": "Cruthaigh rannóg ceisteanna coitianta ón doiciméad seo leis na 10 gceist is coitianta agus freagraí beachta."
       },
       "abstract": {
-        "label": "Teibí",
-        "desc": "Scríobh teibí eolaíoch.",
-        "prompt": "Scríobh teibí eolaíoch (uas. 250 focal) don doiciméad seo le cuspóir, modh, torthaí agus conclúid."
+        "label": "Achoimre acadúil",
+        "desc": "Scríobh achoimre acadúil.",
+        "prompt": "Scríobh achoimre acadúil (uas. 250 focal) don doiciméad seo le cuspóir, modh, torthaí agus conclúid."
       },
       "linkedin": {
         "label": "Post LinkedIn",
@@ -469,8 +469,12 @@
     }
   },
   "lang_hint": {
-    "auto_applied": "Aithníodh {lang} agus úsáideadh é chun an téacs a léamh. Is féidir leat an teanga a athrú am ar bith.",
+    "auto_applied": "Aithníodh {lang} agus úsáideadh í chun an téacs a léamh. Is féidir leat an teanga a athrú am ar bith.",
     "uncertain": "Níor aithníodh an teanga go cinnte. Úsáidfear {lang}.",
-    "dismiss": "Ní anois"
+    "dismiss": "Ní anois",
+    "status_auto": "{lang} (aitheanta go huathoibríoch)",
+    "status_uncertain": "{lang} (níl an t-aitheantas cinnte)",
+    "status_manual": "{lang} (roghnaithe de láimh)",
+    "status_system": "{lang} (uathoibríoch)"
   }
 }

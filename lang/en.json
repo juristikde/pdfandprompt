@@ -471,6 +471,10 @@
   "lang_hint": {
     "auto_applied": "{lang} detected and used for reading. You can change the language at any time.",
     "uncertain": "Language not detected with certainty. Using {lang}.",
-    "dismiss": "Not now"
+    "dismiss": "Not now",
+    "status_auto": "{lang} (detected automatically)",
+    "status_uncertain": "{lang} (not detected with certainty)",
+    "status_manual": "{lang} (chosen manually)",
+    "status_system": "{lang} (automatic)"
   }
 }

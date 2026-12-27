@@ -4,10 +4,10 @@
     "ocr_lang_code": "sqi",
     "lang_name": "Shqip",
     "select_label": "SQ",
-    "answer_in_language": "Përgjigju gjithmonë në shqip.",
+    "answer_in_language": "Përgjigjuni gjithmonë në shqip.",
     "ocr_page_label": "Faqja OCR",
     "text_chip": "Skedar teksti",
-    "clipboard_chip": "Shkëmbyesi"
+    "clipboard_chip": "Kujtesa e përkohshme"
   },
   "brand": {
     "name": "PDFandPrompt"
@@ -30,26 +30,26 @@
     "language_placeholder": "Kërkoni gjuhën…",
     "page_range_toggle": "Intervali i faqeve",
     "page_range_placeholder": "p.sh. 1,3,5-7",
-    "advanced_toggle": "Cilësimet e avancuara",
+    "advanced_toggle": "Cilësime të avancuara",
     "image_enhancement": "Përmirësimi i imazhit",
     "image_enhancement_sub": "Optimizoni kontrastin",
-    "parallel_mode": "Mënyra paralele",
+    "parallel_mode": "Modaliteti paralel",
     "parallel_mode_sub": "Disa faqe njëkohësisht",
     "pages_at_once": "Faqe njëkohësisht",
     "ocr_only": "Vetëm OCR (injoroni shtresën e tekstit)",
-    "fast_mode": "Mënyra e shpejtë"
+    "fast_mode": "Modaliteti i shpejtë"
   },
   "ocr_run": {
-    "button": "Lexoni tekstin",
+    "button": "Nxirrni tekstin",
     "running": "Në proces…",
-    "hint": "Hapni skedarin, pastaj lexoni tekstin"
+    "hint": "Hapni skedarin, pastaj nxirrni tekstin"
   },
   "loading": {
     "did_you_know": "A e dinit?",
     "facts": [
-      "Oktapodët kanë tre zemra.",
+      "Oktapodët kanë tri zemra.",
       "Mjalti nuk prishet kurrë.",
-      "Truri përbëhet nga 73% ujë.",
+      "73% e trurit është ujë.",
       "Flamingot bëhen rozë nga ushqimi i tyre.",
       "Fluturat shijojnë me këmbë.",
       "Vetëtima është më e nxehtë se sipërfaqja e Diellit.",
@@ -125,10 +125,10 @@
   "clipboard_paste": {
     "file_added": "U shtua nga kujtesa e përkohshme",
     "empty": "Kujtesa e përkohshme nuk përmban përmbajtje të mbështetur.",
-    "text_file_name": "shkëmbyesi.txt"
+    "text_file_name": "teksti-i-kopjuar.txt"
   },
   "tutorial": {
-    "back": "Prapa",
+    "back": "Kthehu",
     "next": "Vazhdo",
     "finish": "U krye ✓",
     "step_label": "Hapi {current} nga {total}",
@@ -137,30 +137,30 @@
       "upload_desc": "Hapni një <strong>skedar PDF</strong>, një <strong>imazh</strong> ose një <strong>skedar ZIP</strong> — skedari mbetet në pajisjen tuaj, asgjë nuk ngarkohet. Ose klikoni <strong>„Ngjitni nga kujtesa e përkohshme“</strong> për të marrë një imazh/PDF të kopjuar ose tekst të thjeshtë drejtpërdrejt.",
       "config_title": "Konfigurimi OCR",
       "config_desc": "Vendosni <strong>gjuhën</strong>, intervalin e faqeve dhe opsionet.",
-      "run_title": "Lexoni tekstin",
-      "run_desc": "Klikoni <strong>Lexoni tekstin</strong>. Njohja ndodh në pajisjen tuaj."
+      "run_title": "Nxirrni tekstin",
+      "run_desc": "Klikoni <strong>Nxirrni tekstin</strong>. Njohja ndodh në pajisjen tuaj."
     },
     "post_ocr_desktop": {
       "new_ocr_title": "Dokument i ri",
       "new_ocr_desc": "Rivendos aplikacionin për një dokument të ri.",
       "nav_title": "Shiriti i navigimit",
       "nav_desc": "Navigoni me shigjetat. ↑ Imazhi, ↓ Teksti. Ikona e kopjimit kopjon faqen aktuale.",
-      "panel_title": "Biblioteka e kërkesave",
-      "panel_desc": "Hap në të djathtë një menu me të gjitha mjetet: kopjimi, përkthimi, bërja e pyetjeve, përmbledhja. Faqja zhvendoset butësisht majtas dhe pranë menusë mbetet e lëvizshme dhe e përdorshme. Rezultatet përfundojnë si kërkesë e gatshme në kujtesën e përkohshme — thjesht ngjiteni në çdo inteligjencë artificiale."
+      "panel_title": "Biblioteka e prompteve",
+      "panel_desc": "Hap në të djathtë një menu me të gjitha mjetet: kopjimi, përkthimi, bërja e pyetjeve, përmbledhja. Faqja zhvendoset butësisht majtas dhe pranë menusë mbetet e lëvizshme dhe e përdorshme. Rezultatet përfundojnë si prompt i gatshëm në kujtesën e përkohshme — thjesht ngjiteni në çdo inteligjencë artificiale."
     },
     "post_ocr_mobile": {
       "new_ocr_title": "Dokument i ri",
       "new_ocr_desc": "Rivendos aplikacionin.",
       "nav_title": "Shiriti i navigimit",
       "nav_desc": "Shigjetat për navigim, ikona e kopjimit për faqen aktuale.",
-      "fab_title": "Biblioteka e kërkesave",
-      "fab_desc": "Hap bibliotekën e kërkesave me të gjitha mjetet dhe cilësimet."
+      "fab_title": "Biblioteka e prompteve",
+      "fab_desc": "Hap bibliotekën e prompteve me të gjitha mjetet dhe cilësimet."
     },
     "menu_help": {
       "settings_title": "Cilësimet",
       "settings_desc": "Vendosni kufirin e karaktereve dhe intervalin e faqeve.",
-      "grid_title": "Pllakat e veprimeve",
-      "grid_desc": "Prekni një pllakë — veprim i menjëhershëm ose fushë hyrëse poshtë. Ylli në cep i fikson të preferuarat në fillim.",
+      "grid_title": "Butonat e veprimeve",
+      "grid_desc": "Prekni një buton — veprim i menjëhershëm ose fushë hyrëse poshtë. Ylli në cep i fikson të preferuarat në fillim.",
       "bottom_title": "Hyrja",
       "bottom_desc": "Fushat hyrëse për pyetjen ose gjuhën e synuar shfaqen këtu.",
       "fab_title": "Mbyllni menynë",
@@ -400,7 +400,7 @@
       "present": {
         "label": "Prezantimi",
         "desc": "Nxirrni strukturën e prezantimit.",
-        "prompt": "Krijo një skicë prezantimi (5-7 rrëshqitje) në bazë të këtij dokumenti me titull, mesazhe kyçe dhe propozime vizualizimi."
+        "prompt": "Krijo një skicë prezantimi (5-7 sllajde) në bazë të këtij dokumenti me titull, mesazhe kyçe dhe propozime vizualizimi."
       },
       "minutes": {
         "label": "Krijoni procesverbalin",
@@ -438,7 +438,7 @@
         "prompt": "Nga ky dokument krijo një seksion FAQ me 10 pyetjet më të shpeshta dhe përgjigje të sakta."
       },
       "abstract": {
-        "label": "Abstrakti",
+        "label": "Përmbledhje shkencore",
         "desc": "Shkruani një abstrakt shkencor.",
         "prompt": "Shkruaj një abstrakt shkencor (maks. 250 fjalë) për këtë dokument me qëllim, metodë, rezultate dhe përfundim."
       },
@@ -469,8 +469,12 @@
     }
   },
   "lang_hint": {
-    "auto_applied": "Gjuha e njohur: {lang}. Teksti u lexua me këtë cilësim. Gjuhën mund ta ndryshosh në çdo kohë.",
+    "auto_applied": "Gjuha e njohur: {lang}. Teksti u lexua me këtë cilësim. Gjuhën mund ta ndryshoni në çdo kohë.",
     "uncertain": "Gjuha nuk u njoh me siguri. Do të përdoret: {lang}.",
-    "dismiss": "Jo tani"
+    "dismiss": "Jo tani",
+    "status_auto": "{lang} (njohur automatikisht)",
+    "status_uncertain": "{lang} (njohja nuk është e sigurt)",
+    "status_manual": "{lang} (zgjedhur manualisht)",
+    "status_system": "{lang} (automatike)"
   }
 }

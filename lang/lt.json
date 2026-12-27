@@ -18,53 +18,53 @@
   },
   "upload": {
     "title": "Atidaryti failą",
-    "cta": "Spustelėk arba nutempk failą čia",
-    "sub": "PDF, vaizdas, tekstas arba ZIP — galimi keli failai",
-    "privacy": "Failas lieka tavo įrenginyje. Nieko neįkeliama.",
-    "first_load": "Pirmą kartą naudojantis puslapis įkelia atpažinimo variklį ir kalbos duomenis. <strong>Tavo failas tuo metu neperduodamas.</strong>",
+    "cta": "Spustelėkite arba nutempkite failą čia",
+    "sub": "PDF, paveikslėlis, tekstas arba ZIP — galimi keli failai",
+    "privacy": "Failas lieka Jūsų įrenginyje. Į serverį niekas nesiunčiama.",
+    "first_load": "Pirmą kartą naudojantis puslapis atsisiunčia atpažinimo variklį ir kalbos duomenis. <strong>Jūsų failas tuo metu neperduodamas.</strong>",
     "paste_clipboard": "Įklijuoti iš iškarpinės"
   },
   "ocr_config": {
-    "title": "OCR konfigūracija",
+    "title": "OCR nustatymai",
     "language_label": "Kalba",
     "language_placeholder": "Ieškoti kalbos…",
-    "page_range_toggle": "Puslapių intervalas",
+    "page_range_toggle": "Puslapių diapazonas",
     "page_range_placeholder": "pvz. 1,3,5-7",
     "advanced_toggle": "Išplėstiniai nustatymai",
-    "image_enhancement": "Vaizdo gerinimas",
-    "image_enhancement_sub": "Optimizuoti kontrastą",
-    "parallel_mode": "Lygiagretus režimas",
+    "image_enhancement": "Vaizdo kokybės gerinimas",
+    "image_enhancement_sub": "Kontrasto optimizavimas",
+    "parallel_mode": "Lygiagretusis režimas",
     "parallel_mode_sub": "Keli puslapiai vienu metu",
     "pages_at_once": "Puslapių vienu metu",
     "ocr_only": "Tik OCR (ignoruoti teksto sluoksnį)",
-    "fast_mode": "Greitas režimas"
+    "fast_mode": "Greitasis režimas"
   },
   "ocr_run": {
     "button": "Nuskaityti tekstą",
     "running": "Vykdoma…",
-    "hint": "Atidaryk failą, tada nuskaityk tekstą"
+    "hint": "Atidarykite failą, tada nuskaitykite tekstą"
   },
   "loading": {
-    "did_you_know": "Ar žinojai?",
+    "did_you_know": "Ar žinote?",
     "facts": [
       "Aštuonkojai turi tris širdis.",
       "Medus niekada negenda.",
-      "Smegenis 73% sudaro vanduo.",
-      "Flamingai tampa rožiniai dėl savo maisto.",
+      "Smegenų 73 % sudaro vanduo.",
+      "Flamingai rausvi tampa dėl maisto.",
       "Drugeliai skonį jaučia kojomis.",
       "Žaibas karštesnis už Saulės paviršių.",
-      "Banginiai dainuoja bendraudami.",
+      "Banginiai dainuoja, kad bendrautų.",
       "Rykliai senesni už medžius.",
       "Sraigė gali miegoti iki 3 metų.",
-      "Kleopatra gyveno arčiau nusileidimo Mėnulyje nei piramidžių."
+      "Kleopatra gyveno arčiau žmogaus išsilaipinimo Mėnulyje laikų nei piramidžių pastatymo."
     ]
   },
   "page_nav": {
     "page": "Puslapis",
     "of": "iš",
-    "directory": "Katalogas",
-    "scroll_to_image": "Į vaizdą",
-    "scroll_to_text": "Į tekstą",
+    "directory": "Turinys",
+    "scroll_to_image": "Prie vaizdo",
+    "scroll_to_text": "Prie teksto",
     "copy_page": "Kopijuoti puslapį"
   },
   "toc": {
@@ -73,54 +73,54 @@
   "actions": {
     "panel_title": "Veiksmai",
     "settings_label": "Nustatymai",
-    "all_chars": "Visi simboliai",
-    "char_limit": "Simbolių limitas",
-    "page_range": "Puslapių intervalas",
+    "all_chars": "Visi ženklai",
+    "char_limit": "Ženklų riba",
+    "page_range": "Puslapių diapazonas",
     "page_range_placeholder": "pvz. 1,3-5",
     "apply": "Taikyti",
     "copy_ocr": "Kopijuoti tekstą",
     "translate": "Versti",
-    "translate_lang_placeholder": "Tikslinė kalba (pvz. anglų)",
+    "translate_lang_placeholder": "Tikslinė kalba (pvz., anglų kalba)",
     "translate_copy": "Versti ir kopijuoti",
     "summary": "Santrauka",
     "structure": "Struktūra",
     "ask_question": "Užduoti klausimą",
     "question_label": "Klausimas",
-    "question_placeholder": "Tavo klausimas…",
+    "question_placeholder": "Jūsų klausimas…",
     "calc_and_copy": "Atsakyti ir kopijuoti",
     "copied": "Nukopijuota ✓",
     "settings_applied": "Nustatymai pritaikyti",
     "all": "Visi"
   },
   "menu": {
-    "hint": "Pasirink veiksmą",
+    "hint": "Pasirinkite veiksmą",
     "close": "Uždaryti meniu",
     "help_btn": "Pagalba"
   },
   "file_list": {
-    "move_up": "Aukštyn",
-    "move_down": "Žemyn",
+    "move_up": "Perkelti aukštyn",
+    "move_down": "Perkelti žemyn",
     "delete": "Ištrinti"
   },
   "errors": {
-    "no_file": "Pirmiausia atidaryk failą.",
+    "no_file": "Pirmiausia atidarykite failą.",
     "no_clipboard_image": "Iškarpinėje nėra vaizdo, PDF ar teksto.",
-    "no_question": "Pirmiausia įvesk klausimą.",
-    "mic_denied": "Prieiga prie mikrofono atmesta.",
-    "no_speech": "Kalbos signalas neatpažintas.",
+    "no_question": "Pirmiausia įveskite klausimą.",
+    "mic_denied": "Negautas leidimas naudoti mikrofoną.",
+    "no_speech": "Kalba neatpažinta.",
     "clipboard_failed": "Nepavyko nukopijuoti į iškarpinę.",
-    "binary_file": "{name}: nėra įskaitomas teksto failas (dvejetainiai duomenys).",
-    "text_too_large": "{name}: teksto failas per didelis (daugiausia 20 MB)."
+    "binary_file": "{name}: neįskaitomas teksto failas (dvejetainiai duomenys).",
+    "text_too_large": "{name}: teksto failas per didelis (ne daugiau kaip 20 MB)."
   },
   "ocr_progress": {
-    "initializing": "Inicializavimas…",
-    "running": "OCR vykdomas… Puslapis",
-    "done": "Atlikta ✓"
+    "initializing": "Ruošiama…",
+    "running": "Vykdomas OCR… puslapis",
+    "done": "Baigta ✓"
   },
   "clipboard": {
     "copied": "Nukopijuota į iškarpinę",
     "copied_short": "nukopijuota",
-    "paste_hint": "Dabar įklijuok į bet kokį DI"
+    "paste_hint": "Dabar įklijuokite į bet kurį DI įrankį"
   },
   "clipboard_paste": {
     "file_added": "Pridėta iš iškarpinės",
@@ -130,39 +130,39 @@
   "tutorial": {
     "back": "Atgal",
     "next": "Toliau",
-    "finish": "Atlikta ✓",
-    "step_label": "{current} žingsnis iš {total}",
+    "finish": "Baigta ✓",
+    "step_label": "Žingsnis {current} iš {total}",
     "pre_ocr": {
       "upload_title": "Atidaryti failą",
-      "upload_desc": "Atidaryk <strong>PDF failą</strong>, <strong>vaizdą</strong> arba <strong>ZIP failą</strong> — failas lieka tavo įrenginyje, nieko neįkeliama. Arba spustelėk <strong>„Įklijuoti iš iškarpinės“</strong>, kad priimtum nukopijuotą vaizdą/PDF arba tiesiogiai paprastą tekstą.",
-      "config_title": "OCR konfigūracija",
-      "config_desc": "Nustatyk <strong>kalbą</strong>, puslapių intervalą ir parinktis.",
+      "upload_desc": "Atidarykite <strong>PDF failą</strong>, <strong>vaizdą</strong> arba <strong>ZIP failą</strong> — failas lieka Jūsų įrenginyje, į serverį niekas nesiunčiama. Arba spustelėkite <strong>„Įklijuoti iš iškarpinės“</strong>, kad naudotumėte nukopijuotą vaizdą/PDF arba tiesiogiai paprastą tekstą.",
+      "config_title": "OCR nustatymai",
+      "config_desc": "Nustatykite <strong>kalbą</strong>, puslapių diapazoną ir parinktis.",
       "run_title": "Nuskaityti tekstą",
-      "run_desc": "Spustelėk <strong>Nuskaityti tekstą</strong>. Atpažinimas vykdomas tavo įrenginyje."
+      "run_desc": "Spustelėkite <strong>Nuskaityti tekstą</strong>. Atpažinimas vykdomas Jūsų įrenginyje."
     },
     "post_ocr_desktop": {
       "new_ocr_title": "Naujas dokumentas",
-      "new_ocr_desc": "Atstato programą naujam dokumentui.",
+      "new_ocr_desc": "Programa nustatoma iš naujo naujam dokumentui.",
       "nav_title": "Navigacijos juosta",
-      "nav_desc": "Naršyk rodyklėmis. ↑ Vaizdas, ↓ Tekstas. Kopijavimo piktograma kopijuoja dabartinį puslapį.",
-      "panel_title": "Promptų biblioteka",
-      "panel_desc": "Dešinėje atidaro meniu su visais įrankiais: kopijuoti, versti, klausti, apibendrinti. Puslapis švelniai pasislenka į kairę ir šalia lieka slenkamas bei naudojamas. Rezultatai patenka kaip paruoštas promptas į iškarpinę — tiesiog įklijuok jį į bet kokį DI."
+      "nav_desc": "Naršykite rodyklėmis. ↑ Vaizdas, ↓ Tekstas. Kopijavimo piktograma kopijuoja esamą puslapį.",
+      "panel_title": "Užklausų biblioteka",
+      "panel_desc": "Dešinėje atidaromas meniu su visais įrankiais: kopijuoti, versti, klausti, apibendrinti. Puslapis švelniai pasislenka į kairę, o jį šalia galima toliau slinkti ir naudoti. Rezultatai kaip paruošta užklausa patenka į iškarpinę — tiesiog įklijuokite ją į bet kurį DI įrankį."
     },
     "post_ocr_mobile": {
       "new_ocr_title": "Naujas dokumentas",
-      "new_ocr_desc": "Atstato programą.",
+      "new_ocr_desc": "Programa nustatoma iš naujo.",
       "nav_title": "Navigacijos juosta",
-      "nav_desc": "Rodyklės navigacijai, kopijavimo piktograma dabartiniam puslapiui.",
-      "fab_title": "Promptų biblioteka",
-      "fab_desc": "Atidaro promptų biblioteką su visais įrankiais ir nustatymais."
+      "nav_desc": "Rodyklės navigacijai, kopijavimo piktograma esamam puslapiui.",
+      "fab_title": "Užklausų biblioteka",
+      "fab_desc": "Atidaro užklausų biblioteką su visais įrankiais ir nustatymais."
     },
     "menu_help": {
       "settings_title": "Nustatymai",
-      "settings_desc": "Nustatyti simbolių limitą ir puslapių intervalą.",
-      "grid_title": "Veiksmų plytelės",
-      "grid_desc": "Paliesk plytelę — momentinis veiksmas arba įvesties laukas apačioje. Žvaigždė kampe prisega mėgstamiausius pradžioje.",
+      "settings_desc": "Nustatyti ženklų ribą ir puslapių diapazoną.",
+      "grid_title": "Veiksmų kortelės",
+      "grid_desc": "Palieskite kortelę — momentinis veiksmas arba įvesties laukas apačioje. Žvaigždutė kampe mėgstamiausius prisega viršuje.",
       "bottom_title": "Įvestis",
-      "bottom_desc": "Įvesties laukai klausimui arba tikslinei kalbai atsiranda čia.",
+      "bottom_desc": "Klausimo arba tikslinės kalbos įvesties laukai rodomi čia.",
       "fab_title": "Uždaryti meniu",
       "fab_desc": "Pakartotinis spustelėjimas/palietimas uždaro meniu."
     }
@@ -258,7 +258,7 @@
       "Analyse": "Analizė",
       "Wirtschaft": "Ekonomika",
       "Recht & Verträge": "Teisė ir sutartys",
-      "Kommunikation": "Komunikacija",
+      "Kommunikation": "Bendravimas",
       "Aufbereitung": "Apdorojimas"
     },
     "items": {
@@ -272,7 +272,7 @@
       },
       "summary": {
         "label": "Santrauka",
-        "desc": "Sukurti kompaktišką dokumento santrauką."
+        "desc": "Sukurti glaustą dokumento santrauką."
       },
       "structure": {
         "label": "Struktūra",
@@ -284,23 +284,23 @@
       },
       "keywords": {
         "label": "Raktiniai žodžiai",
-        "desc": "Išgauti svarbiausius raktinius žodžius ir specialius terminus.",
+        "desc": "Išgauti svarbiausius raktinius žodžius ir specialiuosius terminus.",
         "prompt": "Išgauk 10 svarbiausių raktinių žodžių ir pagrindinių sąvokų iš šio nuskaityto teksto. Išvardyk juos su trumpu paaiškinimu."
       },
       "timeline": {
         "label": "Laiko juosta",
-        "desc": "Visos datos ir įvykiai kaip laiko juosta.",
-        "prompt": "Sukurk chronologinę laiko juostą visų tekste minimų įvykių, datų ir terminų."
+        "desc": "Datos ir įvykiai laiko juostoje.",
+        "prompt": "Sukurk visų tekste minimų įvykių, datų ir terminų chronologinę laiko juostą."
       },
       "risks": {
         "label": "Rizikų analizė",
         "desc": "Nustatyti rizikas ir įspėjamuosius ženklus.",
-        "prompt": "Išanalizuok šį tekstą dėl rizikų, įspėjamųjų ženklų ir galimų problemų. Išvardyk juos pagal sunkumą."
+        "prompt": "Išanalizuok šį tekstą dėl rizikų, įspėjamųjų ženklų ir galimų problemų. Surūšiuok jas pagal sunkumą."
       },
       "entities": {
         "label": "Žmonės ir vietos",
-        "desc": "Išgauti veikėjus ir vietas iš teksto.",
-        "prompt": "Išgauk visus minimus žmones, įmones, vietas ir institucijas iš šio nuskaityto teksto su atitinkamu kontekstu."
+        "desc": "Išgauti tekste minimus asmenis ir vietas.",
+        "prompt": "Išgauk visus minimus asmenis, įmones, vietas ir institucijas iš šio nuskaityto teksto ir nurodyk kontekstą."
       },
       "sentiment": {
         "label": "Nuotaikos analizė",
@@ -308,84 +308,84 @@
         "prompt": "Atlik šio teksto nuotaikos analizę. Nustatyk toną (teigiamas/neigiamas/neutralus), emocijas ir vertinamąsias formuluotes."
       },
       "questions": {
-        "label": "Išvesti klausimus",
-        "desc": "Atskleisti neišaiškintus klausimus ir prieštaravimus.",
+        "label": "Atviri klausimai",
+        "desc": "Atskleisti neišspręstus klausimus ir prieštaravimus.",
         "prompt": "Kokius atvirus klausimus, neaiškumus ar prieštaravimus randi šiame tekste? Išvardyk visus."
       },
       "glossary": {
         "label": "Žodynėlis",
-        "desc": "Suprantamai paaiškinti specialius terminus.",
-        "prompt": "Sukurk visų specialių terminų ir neįprastų posakių šiame tekste žodynėlį su paprastais paaiškinimais."
+        "desc": "Suprantamai paaiškinti specialiuosius terminus.",
+        "prompt": "Sukurk visų specialiųjų terminų ir neįprastų posakių šiame tekste žodynėlį su paprastais paaiškinimais."
       },
       "invoice": {
-        "label": "Patikrinti sąskaitą",
-        "desc": "Patikrinti sąskaitos pozicijas ir sumas.",
-        "prompt": "Patikrink šią nuskaitytą sąskaitą: ar sutampa pozicijos, kiekiai, vieneto kainos ir bendra suma? Ar yra neatitikimų?"
+        "label": "Patikrinti sąskaitą faktūrą",
+        "desc": "Patikrinti sąskaitos faktūros eilutes ir sumas.",
+        "prompt": "Patikrink šią nuskaitytą sąskaitą faktūrą: ar sutampa eilutės, kiekiai, vieneto kainos ir bendra suma? Ar yra neatitikimų?"
       },
       "costs": {
         "label": "Išlaidų suvestinė",
         "desc": "Struktūriškai apibendrinti išlaidas.",
-        "prompt": "Sukurk iš šio nuskaityto teksto struktūrišką išlaidų suvestinę su kategorijomis, atskiromis pozicijomis ir bendra suma."
+        "prompt": "Sukurk iš šio nuskaityto teksto struktūruotą išlaidų suvestinę su kategorijomis, atskiromis eilutėmis ir bendra suma."
       },
       "compare": {
         "label": "Kainų palyginimas",
         "desc": "Palyginti kainas su rinkos kainomis.",
-        "prompt": "Sukurk šiame tekste minimų produktų ar paslaugų kainų palyginimą. Internete rask dabartines rinkos kainas ir sukurk palyginimą su nuokrypiais % ir €."
+        "prompt": "Sukurk šiame tekste minimų produktų ar paslaugų kainų palyginimą. Internete ieškok dabartinių rinkos kainų ir sukurk palyginimą su nuokrypiais procentais ir eurais."
       },
       "budget": {
         "label": "Biudžeto planas",
         "desc": "Sukurti biudžetą iš teksto skaičių.",
-        "prompt": "Sukurk iš šiame tekste minimų skaičių struktūrišką biudžeto planą su pajamomis, išlaidomis ir balansu."
+        "prompt": "Sukurk iš šiame tekste minimų skaičių struktūruotą biudžeto planą su pajamomis, išlaidomis ir likučiu."
       },
       "roi": {
         "label": "Apskaičiuoti ROI",
         "desc": "Apskaičiuoti grąžą ir atsipirkimą.",
-        "prompt": "Apskaičiuok pagal skaičius šiame tekste investicijų grąžą (ROI), atsipirkimo laiką ir grynąjį pelną."
+        "prompt": "Pagal skaičius šiame tekste apskaičiuok investicijų grąžą (ROI), atsipirkimo laiką ir grynąjį pelną."
       },
       "offer": {
         "label": "Įvertinti pasiūlymą",
         "desc": "Kritiškai įvertinti pasiūlymą ar sutartį.",
-        "prompt": "Įvertink šį pasiūlymą/šią sutartį: kokios svarbiausios sąlygos? Kas palanku, kas nepalanku? Ar yra derybų potencialo?"
+        "prompt": "Įvertink šį pasiūlymą/šią sutartį: kokios svarbiausios sąlygos? Kas palanku, kas nepalanku? Ar yra galimybės derėtis?"
       },
       "kpi": {
         "label": "Išgauti KPI",
-        "desc": "Rodikliai ir metrikos iš teksto.",
-        "prompt": "Išgauk visus rodiklius (KPI), metrikas ir veiklos indikatorius iš šio teksto ir surūšiuok juos pagal kategoriją."
+        "desc": "Pagrindiniai rodikliai iš teksto.",
+        "prompt": "Išgauk visus rodiklius (KPI), metrikas ir veiklos indikatorius iš šio teksto ir suskirstyk juos pagal kategorijas."
       },
       "taxes": {
-        "label": "Mokestinis aktualumas",
-        "desc": "Išryškinti mokestiškai aktualų turinį.",
-        "prompt": "Nustatyk visą mokestiškai aktualią informaciją, patvirtinimus ir pozicijas šiame dokumente. Ką galima atskaityti?"
+        "label": "Svarba mokesčiams",
+        "desc": "Išryškinti mokesčiams svarbų turinį.",
+        "prompt": "Nustatyk visą mokesčiams svarbią informaciją, dokumentus ir eilutes šiame dokumente. Ką galima atskaityti?"
       },
       "supplier": {
         "label": "Tiekėjų palyginimas",
         "desc": "Palyginti tiekėjus ir sąlygas.",
-        "prompt": "Sukurk iš šiame dokumente minimų tiekėjų, kainų ir sąlygų palyginimo lentelę sprendimui priimti."
+        "prompt": "Sukurk iš šiame dokumente minimų tiekėjų, kainų ir sąlygų palyginimo lentelę sprendimui pagrįsti."
       },
       "contract": {
         "label": "Patikrinti sutartį",
-        "desc": "Patikrinti sutarties punktus ir rizikas.",
-        "prompt": "Išanalizuok šią sutartį: kurie punktai neįprasti ar nepalankūs? Į ką turėčiau ypač atkreipti dėmesį? Ar yra spąstų?"
+        "desc": "Patikrinti sutarties sąlygas ir rizikas.",
+        "prompt": "Išanalizuok šią sutartį: kurios sąlygos neįprastos ar nepalankios? Į ką turėčiau ypač atkreipti dėmesį? Ar yra spąstų?"
       },
       "clauses": {
-        "label": "Išgauti punktus",
-        "desc": "Išvardyti punktus, terminus ir pareigas.",
-        "prompt": "Išgauk visus svarbius punktus, terminus, pareigas ir teises iš šios sutarties ir aiškiai juos išvardyk."
+        "label": "Išgauti sąlygas",
+        "desc": "Išvardyti sąlygas, terminus ir pareigas.",
+        "prompt": "Išgauk visas svarbias sąlygas, terminus, pareigas ir teises iš šios sutarties ir aiškiai jas išvardyk."
       },
       "legal_sum": {
         "label": "Teisinė santrauka",
         "desc": "Paaiškinti teisinį dokumentą paprasta kalba.",
-        "prompt": "Paaiškink esminį šio teisinio dokumento turinį paprasta, aiškia kalba be specialaus žargono."
+        "prompt": "Paaiškink esminį šio teisinio dokumento turinį paprasta, aiškia kalba be profesinio žargono."
       },
       "deadlines": {
         "label": "Išryškinti terminus",
-        "desc": "Išgauti visus terminus ir galutines datas.",
-        "prompt": "Išvardyk visus terminus, galiojimo laikotarpius, nutraukimo terminus ir laiko atžvilgiu kritines datas iš šio dokumento chronologine tvarka."
+        "desc": "Išgauti visus terminus.",
+        "prompt": "Išvardyk visus terminus, galiojimo laikotarpius, nutraukimo terminus ir laiko požiūriu svarbias datas iš šio dokumento chronologine tvarka."
       },
       "gdpr": {
-        "label": "GDPR patikra",
+        "label": "BDAR patikra",
         "desc": "Patikrinti duomenų apsaugos rizikas.",
-        "prompt": "Patikrink šį dokumentą dėl GDPR aktualumo: kokie asmens duomenys tvarkomi? Ar yra duomenų apsaugos rizikų?"
+        "prompt": "Patikrink šį dokumentą dėl BDAR svarbos: kokie asmens duomenys tvarkomi? Ar yra duomenų apsaugos rizikų?"
       },
       "email": {
         "label": "Parašyti el. laišką",
@@ -400,12 +400,12 @@
       "present": {
         "label": "Pristatymas",
         "desc": "Išvesti pristatymo struktūrą.",
-        "prompt": "Sukurk pristatymo (5-7 skaidrės) planą pagal šį dokumentą su pavadinimu, pagrindiniais teiginiais ir vizualizacijos pasiūlymais."
+        "prompt": "Sukurk pristatymo (5–7 skaidrės) struktūrą pagal šį dokumentą su pavadinimu, pagrindiniais teiginiais ir vizualizacijos pasiūlymais."
       },
       "minutes": {
         "label": "Sukurti protokolą",
         "desc": "Sukurti posėdžio protokolą iš teksto.",
-        "prompt": "Sukurk iš šio teksto struktūrišką posėdžio protokolą su darbotvarke, sprendimais, atvirais punktais ir atsakingais asmenimis."
+        "prompt": "Sukurk iš šio teksto struktūruotą posėdžio protokolą su darbotvarke, sprendimais, neišspręstais klausimais ir atsakingais asmenimis."
       },
       "press": {
         "label": "Pranešimas spaudai",
@@ -415,22 +415,22 @@
       "simplify": {
         "label": "Supaprastinti",
         "desc": "Performuluoti tekstą paprasta kalba.",
-        "prompt": "Perrašyk šį tekstą paprasta, aiškia kalba (skaitomumo indeksas: mokyklos 8 lygis). Išsaugok visą svarbią informaciją."
+        "prompt": "Perrašyk šį tekstą paprasta, aiškia kalba (skaitomumo lygis: 8 klasė). Išsaugok visą svarbią informaciją."
       },
       "bullet": {
-        "label": "Punktai",
-        "desc": "Apibendrinti pagrindinius punktus kaip punktus.",
-        "prompt": "Išgauk svarbiausius punktus iš šio teksto ir išvardyk juos kaip glaustus punktus (daugiausia 15 punktų)."
+        "label": "Sąrašas punktais",
+        "desc": "Apibendrinti pagrindinius teiginius punktais.",
+        "prompt": "Išgauk svarbiausius teiginius iš šio teksto ir išvardyk juos glaustais punktais (daugiausia 15 punktų)."
       },
       "table": {
         "label": "Sukurti lentelę",
-        "desc": "Perkelti informaciją į lentelės formatą.",
-        "prompt": "Paversk visą struktūrišką informaciją (sąrašus, palyginimus, duomenis) iš šio teksto į aiškias lenteles."
+        "desc": "Pateikti informaciją lentelėmis.",
+        "prompt": "Paversk visą struktūruotą informaciją (sąrašus, palyginimus, duomenis) iš šio teksto aiškiomis lentelėmis."
       },
       "action": {
         "label": "Užduočių sąrašas",
-        "desc": "Išvesti veiksmų žingsnius ir užduotis.",
-        "prompt": "Sukurk iš šio dokumento prioritetinį užduočių sąrašą su konkrečiais veiksmų žingsniais, atsakingais asmenimis ir terminais."
+        "desc": "Nurodyti veiksmus ir užduotis.",
+        "prompt": "Sukurk iš šio dokumento pagal svarbą surūšiuotą užduočių sąrašą su konkrečiais veiksmų žingsniais, atsakingais asmenimis ir terminais."
       },
       "faq": {
         "label": "Sukurti DUK",
@@ -440,17 +440,17 @@
       "abstract": {
         "label": "Santrauka",
         "desc": "Parašyti mokslinę santrauką.",
-        "prompt": "Parašyk mokslinę santrauką (daugiausia 250 žodžių) šiam dokumentui su tikslu, metodu, rezultatais ir išvada."
+        "prompt": "Parašyk mokslinę santrauką (daugiausia 250 žodžių) šio dokumento su tikslu, metodu, rezultatais ir išvada."
       },
       "linkedin": {
-        "label": "Įrašas LinkedIn",
-        "desc": "Sukurti įrašą LinkedIn iš turinio.",
-        "prompt": "Sukurk patrauklų įrašą LinkedIn (daugiausia 1300 simbolių) pagal pagrindinius šio dokumento teiginius. Su 3 aktualiais grotažymiais."
+        "label": "„LinkedIn“ įrašas",
+        "desc": "Sukurti „LinkedIn“ įrašą iš turinio.",
+        "prompt": "Sukurk patrauklų „LinkedIn“ įrašą (daugiausia 1300 ženklų) pagal pagrindinius šio dokumento teiginius. Su 3 aktualiais grotažymėmis."
       }
     },
     "dynamic": {
       "translate": {
-        "prompt": "Išversk žemiau pateiktą tekstą puslapis po puslapio į kalbą: {lang}.",
+        "prompt": "Išversk žemiau pateiktą tekstą puslapis po puslapio į šią kalbą: {lang}.",
         "prompt_no_lang": "Išversk žemiau pateiktą tekstą puslapis po puslapio į tinkamą tikslinę kalbą.",
         "answer_in": "Atsakai šia kalba: {lang}.",
         "answer_in_fallback": "Atsakai tinkama tiksline kalba.",
@@ -469,8 +469,12 @@
     }
   },
   "lang_hint": {
-    "auto_applied": "Atpažinta kalba: {lang}. Tekstas nuskaitytas su šiuo nustatymu. Kalbą gali pakeisti bet kada.",
+    "auto_applied": "Atpažinta kalba: {lang}. Tekstas nuskaitytas su šiuo nustatymu. Kalbą galite pakeisti bet kada.",
     "uncertain": "Kalbos nepavyko patikimai atpažinti. Bus naudojama: {lang}.",
-    "dismiss": "Ne dabar"
+    "dismiss": "Ne dabar",
+    "status_auto": "{lang} (atpažinta automatiškai)",
+    "status_uncertain": "{lang} (atpažinta nepatikimai)",
+    "status_manual": "{lang} (pasirinkta rankiniu būdu)",
+    "status_system": "{lang} (automatiškai)"
   }
 }

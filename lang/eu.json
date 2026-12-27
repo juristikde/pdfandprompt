@@ -25,7 +25,7 @@
     "paste_clipboard": "Itsatsi arbeletik"
   },
   "ocr_config": {
-    "title": "OCR konfigurazioa",
+    "title": "OCR ezarpenak",
     "language_label": "Hizkuntza",
     "language_placeholder": "Bilatu hizkuntza…",
     "page_range_toggle": "Orri-tartea",
@@ -56,13 +56,13 @@
       "Baleek komunikatzeko abesten dute.",
       "Marrazoak zuhaitzak baino zaharragoak dira.",
       "Bare batek 3 urte arte lo egin dezake.",
-      "Kleopatra ilargiratzea piramideak baino gertuago bizi izan zen."
+      "Kleopatra denboran gertuago bizi izan zen ilargiratzeaz piramideen eraikuntzaz baino."
     ]
   },
   "page_nav": {
     "page": "Orria",
     "of": "-(e)tik",
-    "directory": "Direktorioa",
+    "directory": "Aurkibidea",
     "scroll_to_image": "Irudira",
     "scroll_to_text": "Testura",
     "copy_page": "Kopiatu orria"
@@ -134,8 +134,8 @@
     "step_label": "{current}. urratsa {total}(e)tik",
     "pre_ocr": {
       "upload_title": "Ireki fitxategia",
-      "upload_desc": "Ireki <strong>PDF fitxategi</strong> bat, <strong>irudi</strong> bat edo <strong>ZIP fitxategi</strong> bat — fitxategia zure gailuan geratzen da, ez da ezer igotzen. Edo egin klik <strong>“Itsatsi arbeletik”</strong> aukeran kopiatutako irudi/PDF bat edo testu arrunta zuzenean hartzeko.",
-      "config_title": "OCR konfigurazioa",
+      "upload_desc": "Ireki <strong>PDF fitxategi</strong> bat, <strong>irudi</strong> bat edo <strong>ZIP fitxategi</strong> bat — fitxategia zure gailuan geratzen da, ez da ezer igotzen. Edo egin klik <strong>«Itsatsi arbeletik»</strong> aukeran kopiatutako irudi/PDF bat edo testu arrunta zuzenean hartzeko.",
+      "config_title": "OCR ezarpenak",
       "config_desc": "Ezarri <strong>hizkuntza</strong>, orri-tartea eta aukerak.",
       "run_title": "Irakurri testua",
       "run_desc": "Egin klik <strong>Irakurri testua</strong> aukeran. Ezagutzea zure gailuan exekutatzen da."
@@ -145,7 +145,7 @@
       "new_ocr_desc": "Aplikazioa berrezartzen du dokumentu berri baterako.",
       "nav_title": "Nabigazio-barra",
       "nav_desc": "Nabigatu geziekin. ↑ Irudia, ↓ Testua. Kopiatzeko ikonoak uneko orria kopiatzen du.",
-      "panel_title": "Prompt liburutegia",
+      "panel_title": "Prompt-liburutegia",
       "panel_desc": "Eskuinean menu bat irekitzen du tresna guztiekin: kopiatu, itzuli, galdetu, laburtu. Orria leunki ezkerrera lerratzen da eta ondoan geratzen da, oraindik korritu eta erabil daiteke. Emaitzak prompt amaitu gisa amaitzen dira arbelean — itsatsi edozein IAtan."
     },
     "post_ocr_mobile": {
@@ -153,8 +153,8 @@
       "new_ocr_desc": "Aplikazioa berrezartzen du.",
       "nav_title": "Nabigazio-barra",
       "nav_desc": "Geziak nabigaziorako, kopiatzeko ikonoa uneko orrirako.",
-      "fab_title": "Prompt liburutegia",
-      "fab_desc": "Prompt liburutegia irekitzen du tresna eta ezarpen guztiekin."
+      "fab_title": "Prompt-liburutegia",
+      "fab_desc": "Prompt-liburutegia irekitzen du tresna eta ezarpen guztiekin."
     },
     "menu_help": {
       "settings_title": "Ezarpenak",
@@ -308,7 +308,7 @@
         "prompt": "Egin testu honen sentimendu-analisia. Identifikatu tonua (positiboa/negatiboa/neutroa), emozioak eta formulazio baloratzaileak."
       },
       "questions": {
-        "label": "Eratorri galderak",
+        "label": "Galdera irekiak",
         "desc": "Aurkitu ebatzi gabeko galderak eta kontraesanak.",
         "prompt": "Zer galdera ireki, ziurgabetasun edo kontraesan aurkitzen dituzu testu honetan? Zerrendatu guztiak."
       },
@@ -330,7 +330,7 @@
       "compare": {
         "label": "Prezioen konparaketa",
         "desc": "Konparatu prezioak merkatuko prezioekin.",
-        "prompt": "Sortu testu honetan aipatutako produktu edo zerbitzuen prezioen konparaketa. Bilatu egungo merkatuko prezioak interneten eta sortu konparaketa % eta €-tan desbideratzeekin."
+        "prompt": "Sortu testu honetan aipatutako produktu edo zerbitzuen prezioen konparaketa. Bilatu egungo merkatuko prezioak interneten eta sortu konparaketa desbideratzeekin %-tan eta €-tan."
       },
       "budget": {
         "label": "Aurrekontu-plana",
@@ -379,7 +379,7 @@
       },
       "deadlines": {
         "label": "Nabarmendu epeak",
-        "desc": "Atera epe eta deadline guztiak.",
+        "desc": "Atera epe eta muga-data guztiak.",
         "prompt": "Zerrendatu dokumentu honetako epe, iraupen, aurreabisuen epe eta data kritiko guztiak kronologikoki."
       },
       "gdpr": {
@@ -399,7 +399,7 @@
       },
       "present": {
         "label": "Aurkezpena",
-        "desc": "Eratorri aurkezpen-egitura.",
+        "desc": "Prestatu aurkezpen-egitura.",
         "prompt": "Sortu aurkezpen baterako eskema (5-7 diapositiba) dokumentu honetan oinarrituta izenburu, puntu gako eta bistaratze-iradokizunekin."
       },
       "minutes": {
@@ -408,9 +408,9 @@
         "prompt": "Sortu bilera-akta egituratua testu honetatik gai-zerrenda, erabaki, puntu ireki eta arduradunekin."
       },
       "press": {
-        "label": "Prentsa-oharrak",
-        "desc": "Sortu prentsa-oharrak dokumentutik.",
-        "prompt": "Idatzi prentsa-oharrak profesionala dokumentu honetako informazio garrantzitsuenean oinarrituta."
+        "label": "Prentsa-oharra",
+        "desc": "Sortu prentsa-oharra dokumentutik.",
+        "prompt": "Idatzi prentsa-oharra profesionala dokumentu honetako informazio garrantzitsuenean oinarrituta."
       },
       "simplify": {
         "label": "Sinplifikatu",
@@ -419,8 +419,8 @@
       },
       "bullet": {
         "label": "Puntu gakoak",
-        "desc": "Laburtu puntu gakoak bulet gisa.",
-        "prompt": "Atera testu honetako puntu garrantzitsuenak eta zerrendatu bulet zehatz gisa (geh. 15 puntu)."
+        "desc": "Laburtu puntu gakoak zerrenda gisa.",
+        "prompt": "Atera testu honetako puntu garrantzitsuenak eta zerrendatu puntu zehatz gisa (geh. 15 puntu)."
       },
       "table": {
         "label": "Sortu taula",
@@ -429,13 +429,13 @@
       },
       "action": {
         "label": "Egitekoen zerrenda",
-        "desc": "Eratorri ekintza-urratsak eta zereginak.",
+        "desc": "Bildu ekintza-urratsak eta zereginak.",
         "prompt": "Sortu lehentasunezko egitekoen zerrenda dokumentu honetatik ekintza-urrats zehatz, arduradun eta epeekin."
       },
       "faq": {
-        "label": "Sortu FAQ",
-        "desc": "Sortu FAQ dokumentuaren edukitik.",
-        "prompt": "Sortu FAQ atala dokumentu honetatik 10 galdera ohikoenekin eta erantzun zehatzekin."
+        "label": "Sortu ohiko galderak",
+        "desc": "Sortu ohiko galderak dokumentuaren edukitik.",
+        "prompt": "Sortu ohiko galderen atala dokumentu honetatik 10 galdera ohikoenekin eta erantzun zehatzekin."
       },
       "abstract": {
         "label": "Laburpen zientifikoa",
@@ -443,9 +443,9 @@
         "prompt": "Idatzi laburpen zientifikoa (geh. 250 hitz) dokumentu honetarako helburu, metodo, emaitza eta ondorioarekin."
       },
       "linkedin": {
-        "label": "LinkedIn argitalpena",
-        "desc": "Sortu LinkedIn argitalpena edukitik.",
-        "prompt": "Sortu LinkedIn argitalpen erakargarria (geh. 1300 karaktere) dokumentu honetako puntu gakoetan oinarrituta. 3 hashtag garrantzitsurekin."
+        "label": "LinkedIn-argitalpena",
+        "desc": "Sortu LinkedIn-argitalpena edukitik.",
+        "prompt": "Sortu LinkedIn-argitalpen erakargarria (geh. 1300 karaktere) dokumentu honetako puntu gakoetan oinarrituta. 3 hashtag garrantzitsurekin."
       }
     },
     "dynamic": {
@@ -471,6 +471,10 @@
   "lang_hint": {
     "auto_applied": "{lang} detektatu da eta irakurtzeko erabili da. Hizkuntza edonoiz alda dezakezu.",
     "uncertain": "Ezin izan da hizkuntza ziurtasunez detektatu. {lang} erabiliko da.",
-    "dismiss": "Orain ez"
+    "dismiss": "Orain ez",
+    "status_auto": "{lang} (automatikoki detektatuta)",
+    "status_uncertain": "{lang} (detekzioa ez da ziurra)",
+    "status_manual": "{lang} (eskuz aukeratuta)",
+    "status_system": "{lang} (automatikoa)"
   }
 }

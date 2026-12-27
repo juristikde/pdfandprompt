@@ -4,7 +4,7 @@
     "ocr_lang_code": "ron",
     "lang_name": "Română",
     "select_label": "RO",
-    "answer_in_language": "Răspunde întotdeauna în română.",
+    "answer_in_language": "Răspunzi întotdeauna în română.",
     "ocr_page_label": "Pagină OCR",
     "text_chip": "Fișier text",
     "clipboard_chip": "Clipboard"
@@ -40,9 +40,9 @@
     "fast_mode": "Mod rapid"
   },
   "ocr_run": {
-    "button": "Citește textul",
+    "button": "Extrage textul",
     "running": "Se execută…",
-    "hint": "Deschide un fișier, apoi citește textul"
+    "hint": "Deschide un fișier, apoi extrage textul"
   },
   "loading": {
     "did_you_know": "Știai că…?",
@@ -62,7 +62,7 @@
   "page_nav": {
     "page": "Pagina",
     "of": "din",
-    "directory": "Director",
+    "directory": "Cuprins",
     "scroll_to_image": "La imagine",
     "scroll_to_text": "La text",
     "copy_page": "Copiază pagina"
@@ -98,14 +98,14 @@
     "help_btn": "Ajutor"
   },
   "file_list": {
-    "move_up": "În sus",
-    "move_down": "În jos",
+    "move_up": "Mută în sus",
+    "move_down": "Mută în jos",
     "delete": "Șterge"
   },
   "errors": {
-    "no_file": "Te rugăm să deschizi mai întâi un fișier.",
+    "no_file": "Deschide mai întâi un fișier.",
     "no_clipboard_image": "Clipboardul nu conține nicio imagine, PDF sau text.",
-    "no_question": "Te rugăm să introduci mai întâi o întrebare.",
+    "no_question": "Introdu mai întâi o întrebare.",
     "mic_denied": "Accesul la microfon a fost refuzat.",
     "no_speech": "Nu a fost detectat niciun semnal vocal.",
     "clipboard_failed": "Copierea în clipboard a eșuat.",
@@ -120,7 +120,7 @@
   "clipboard": {
     "copied": "Copiat în clipboard",
     "copied_short": "copiat",
-    "paste_hint": "Acum lipește în orice inteligență artificială"
+    "paste_hint": "Acum lipește într-un asistent AI"
   },
   "clipboard_paste": {
     "file_added": "Adăugat din clipboard",
@@ -129,7 +129,7 @@
   },
   "tutorial": {
     "back": "Înapoi",
-    "next": "Înainte",
+    "next": "Mai departe",
     "finish": "Gata ✓",
     "step_label": "Pasul {current} din {total}",
     "pre_ocr": {
@@ -137,8 +137,8 @@
       "upload_desc": "Deschide un <strong>fișier PDF</strong>, o <strong>imagine</strong> sau un <strong>fișier ZIP</strong> — fișierul rămâne pe dispozitivul tău, nu se încarcă nimic. Sau fă clic pe <strong>„Lipește din clipboard”</strong> pentru a prelua o imagine/un PDF copiat sau direct text simplu.",
       "config_title": "Configurare OCR",
       "config_desc": "Setează <strong>limba</strong>, intervalul de pagini și opțiunile.",
-      "run_title": "Citește textul",
-      "run_desc": "Fă clic pe <strong>Citește textul</strong>. Recunoașterea rulează pe dispozitivul tău."
+      "run_title": "Extrage textul",
+      "run_desc": "Fă clic pe <strong>Extrage textul</strong>. Recunoașterea rulează pe dispozitivul tău."
     },
     "post_ocr_desktop": {
       "new_ocr_title": "Document nou",
@@ -146,7 +146,7 @@
       "nav_title": "Bară de navigare",
       "nav_desc": "Navighează cu săgețile. ↑ imagine, ↓ text. Pictograma de copiere copiază pagina curentă.",
       "panel_title": "Bibliotecă de prompturi",
-      "panel_desc": "Deschide în dreapta un meniu cu toate instrumentele: copiere, traducere, întrebări, rezumate. Pagina se deplasează ușor spre stânga și poate fi în continuare derulată și folosită alături. Rezultatele ajung ca prompt gata făcut în clipboard — lipește-le pur și simplu în orice inteligență artificială."
+      "panel_desc": "Deschide în dreapta un meniu cu toate instrumentele: copiere, traducere, întrebări, rezumate. Pagina se deplasează ușor spre stânga și poate fi în continuare derulată și folosită alături. Rezultatele ajung ca prompt gata făcut în clipboard — lipește-le pur și simplu într-un asistent AI."
     },
     "post_ocr_mobile": {
       "new_ocr_title": "Document nou",
@@ -159,8 +159,8 @@
     "menu_help": {
       "settings_title": "Setări",
       "settings_desc": "Setează limita de caractere și intervalul de pagini.",
-      "grid_title": "Dale de acțiune",
-      "grid_desc": "Atinge o dală — acțiune imediată sau câmp de introducere mai jos. Steaua din colț fixează favoritele la început.",
+      "grid_title": "Butoane de acțiune",
+      "grid_desc": "Atinge un buton — acțiune imediată sau câmp de introducere mai jos. Steaua din colț fixează favoritele la început.",
       "bottom_title": "Introducere",
       "bottom_desc": "Câmpurile de introducere pentru întrebare sau limba țintă apar aici.",
       "fab_title": "Închide meniul",
@@ -438,7 +438,7 @@
         "prompt": "Creează din acest document o secțiune FAQ cu cele 10 cele mai frecvente întrebări și răspunsuri precise."
       },
       "abstract": {
-        "label": "Abstract",
+        "label": "Rezumat științific",
         "desc": "Redactează un abstract științific.",
         "prompt": "Scrie un abstract științific (max. 250 de cuvinte) pentru acest document, cu scop, metodă, rezultate și concluzie."
       },
@@ -471,6 +471,10 @@
   "lang_hint": {
     "auto_applied": "Limbă detectată: {lang}. Textul a fost extras în această limbă. Poți schimba limba oricând.",
     "uncertain": "Limba nu a fost detectată cu siguranță. Se va folosi {lang}.",
-    "dismiss": "Nu acum"
+    "dismiss": "Nu acum",
+    "status_auto": "{lang} (detectată automat)",
+    "status_uncertain": "{lang} (detectare nesigură)",
+    "status_manual": "{lang} (aleasă manual)",
+    "status_system": "{lang} (automată)"
   }
 }

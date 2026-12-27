@@ -17,22 +17,22 @@
     "help": "Pomoć"
   },
   "upload": {
-    "title": "Otvorite datoteku",
+    "title": "Otvori datoteku",
     "cta": "Kliknite ili povucite datoteku ovdje",
     "sub": "PDF, slika, tekst ili ZIP — moguće je više datoteka",
-    "privacy": "Datoteka ostaje na vašem uređaju. Ništa se ne učitava.",
+    "privacy": "Datoteka ostaje na vašem uređaju. Ništa se ne šalje.",
     "first_load": "Pri prvom korištenju stranica učitava mehanizam za prepoznavanje i jezične podatke. <strong>Vaša datoteka se pritom ne prenosi.</strong>",
-    "paste_clipboard": "Zalijepite iz međuspremnika"
+    "paste_clipboard": "Zalijepi iz međuspremnika"
   },
   "ocr_config": {
-    "title": "OCR konfiguracija",
+    "title": "Konfiguracija OCR",
     "language_label": "Jezik",
     "language_placeholder": "Pretražite jezik…",
     "page_range_toggle": "Raspon stranica",
     "page_range_placeholder": "npr. 1,3,5-7",
     "advanced_toggle": "Napredne postavke",
     "image_enhancement": "Poboljšanje slike",
-    "image_enhancement_sub": "Optimizirajte kontrast",
+    "image_enhancement_sub": "Optimizacija kontrasta",
     "parallel_mode": "Paralelni način",
     "parallel_mode_sub": "Više stranica istovremeno",
     "pages_at_once": "Stranica istovremeno",
@@ -40,17 +40,17 @@
     "fast_mode": "Brzi način"
   },
   "ocr_run": {
-    "button": "Pročitajte tekst",
+    "button": "Prepoznaj tekst",
     "running": "U tijeku…",
-    "hint": "Otvorite datoteku, zatim pročitajte tekst"
+    "hint": "Otvori datoteku, zatim prepoznaj tekst"
   },
   "loading": {
     "did_you_know": "Jeste li znali?",
     "facts": [
       "Hobotnice imaju tri srca.",
       "Med se nikada ne kvari.",
-      "Mozak se sastoji od 73% vode.",
-      "Flaminzi postaju ružičasti zbog svoje hrane.",
+      "Mozak se sastoji od 73 % vode.",
+      "Plamenci postaju ružičasti zbog svoje hrane.",
       "Leptiri okus osjećaju nogama.",
       "Munja je toplija od površine Sunca.",
       "Kitovi pjevaju kako bi komunicirali.",
@@ -65,7 +65,7 @@
     "directory": "Sadržaj",
     "scroll_to_image": "Na sliku",
     "scroll_to_text": "Na tekst",
-    "copy_page": "Kopirajte stranicu"
+    "copy_page": "Kopiraj stranicu"
   },
   "toc": {
     "title": "Sadržaj"
@@ -78,28 +78,28 @@
     "page_range": "Raspon stranica",
     "page_range_placeholder": "npr. 1,3-5",
     "apply": "Primijeni",
-    "copy_ocr": "Kopirajte tekst",
-    "translate": "Prevedite",
+    "copy_ocr": "Kopiraj tekst",
+    "translate": "Prevedi",
     "translate_lang_placeholder": "Ciljni jezik (npr. engleski)",
-    "translate_copy": "Prevedite i kopirajte",
+    "translate_copy": "Prevedi i kopiraj",
     "summary": "Sažetak",
     "structure": "Struktura",
-    "ask_question": "Postavite pitanje",
+    "ask_question": "Postavi pitanje",
     "question_label": "Pitanje",
     "question_placeholder": "Vaše pitanje…",
-    "calc_and_copy": "Odgovorite i kopirajte",
+    "calc_and_copy": "Odgovori i kopiraj",
     "copied": "Kopirano ✓",
     "settings_applied": "Postavke su primijenjene",
     "all": "Sve"
   },
   "menu": {
     "hint": "Odaberite radnju",
-    "close": "Zatvorite izbornik",
+    "close": "Zatvori izbornik",
     "help_btn": "Pomoć"
   },
   "file_list": {
-    "move_up": "Pomaknite gore",
-    "move_down": "Pomaknite dolje",
+    "move_up": "Pomakni gore",
+    "move_down": "Pomakni dolje",
     "delete": "Izbriši"
   },
   "errors": {
@@ -109,18 +109,18 @@
     "mic_denied": "Pristup mikrofonu je odbijen.",
     "no_speech": "Nije prepoznat govorni signal.",
     "clipboard_failed": "Kopiranje u međuspremnik nije uspjelo.",
-    "binary_file": "{name}: nečitljiva tekstualna datoteka (binarni podaci).",
+    "binary_file": "{name}: nije čitljiva tekstualna datoteka (binarni podaci).",
     "text_too_large": "{name}: tekstualna datoteka je prevelika (najviše 20 MB)."
   },
   "ocr_progress": {
     "initializing": "Inicijalizacija…",
-    "running": "OCR je u tijeku… Stranica",
+    "running": "OCR je u tijeku… stranica",
     "done": "Gotovo ✓"
   },
   "clipboard": {
     "copied": "Kopirano u međuspremnik",
     "copied_short": "kopirano",
-    "paste_hint": "Sada zalijepite u bilo koji AI"
+    "paste_hint": "Sada zalijepi u bilo koju umjetnu inteligenciju"
   },
   "clipboard_paste": {
     "file_added": "Dodano iz međuspremnika",
@@ -133,28 +133,28 @@
     "finish": "Gotovo ✓",
     "step_label": "Korak {current} od {total}",
     "pre_ocr": {
-      "upload_title": "Otvorite datoteku",
-      "upload_desc": "Otvorite <strong>PDF datoteku</strong>, <strong>sliku</strong> ili <strong>ZIP datoteku</strong> — datoteka ostaje na vašem uređaju, ništa se ne učitava. Ili kliknite na <strong>„Zalijepite iz međuspremnika“</strong> kako biste preuzeli kopiranu sliku/PDF ili izravno običan tekst.",
-      "config_title": "OCR konfiguracija",
-      "config_desc": "Postavite <strong>jezik</strong>, raspon stranica i opcije.",
-      "run_title": "Pročitajte tekst",
-      "run_desc": "Kliknite na <strong>Pročitajte tekst</strong>. Prepoznavanje se odvija na vašem uređaju."
+      "upload_title": "Otvori datoteku",
+      "upload_desc": "Otvorite <strong>datoteku PDF</strong>, <strong>sliku</strong> ili <strong>datoteku ZIP</strong> — datoteka ostaje na vašem uređaju, ništa se ne šalje. Ili kliknite na <strong>„Zalijepi iz međuspremnika“</strong> kako biste preuzeli kopiranu sliku/PDF ili izravno običan tekst.",
+      "config_title": "Konfiguracija OCR",
+      "config_desc": "Postavite <strong>jezik</strong>, raspon stranica i mogućnosti.",
+      "run_title": "Prepoznaj tekst",
+      "run_desc": "Kliknite na <strong>Prepoznaj tekst</strong>. Prepoznavanje se odvija na vašem uređaju."
     },
     "post_ocr_desktop": {
       "new_ocr_title": "Novi dokument",
       "new_ocr_desc": "Resetira aplikaciju za novi dokument.",
       "nav_title": "Navigacijska traka",
       "nav_desc": "Navigirajte strelicama. ↑ Slika, ↓ Tekst. Ikona za kopiranje kopira trenutačnu stranicu.",
-      "panel_title": "Biblioteka upita",
-      "panel_desc": "Otvara izbornik s desne strane sa svim alatima: kopiranje, prevođenje, postavljanje pitanja, sažimanje. Stranica se nježno pomiče ulijevo i pored izbornika ostaje pomična i upotrebljiva. Rezultati završavaju kao gotov upit u međuspremniku — jednostavno ga zalijepite u bilo koji AI."
+      "panel_title": "Knjižnica promptova",
+      "panel_desc": "Otvara izbornik s desne strane sa svim alatima: kopiranje, prevođenje, postavljanje pitanja, sažimanje. Stranica se nježno pomiče ulijevo i pored izbornika ostaje pomična i upotrebljiva. Rezultati završavaju kao gotov prompt u međuspremniku — jednostavno ga zalijepite u bilo koju umjetnu inteligenciju."
     },
     "post_ocr_mobile": {
       "new_ocr_title": "Novi dokument",
       "new_ocr_desc": "Resetira aplikaciju.",
       "nav_title": "Navigacijska traka",
       "nav_desc": "Strelice za navigaciju, ikona za kopiranje za trenutačnu stranicu.",
-      "fab_title": "Biblioteka upita",
-      "fab_desc": "Otvara biblioteku upita sa svim alatima i postavkama."
+      "fab_title": "Knjižnica promptova",
+      "fab_desc": "Otvara knjižnicu promptova sa svim alatima i postavkama."
     },
     "menu_help": {
       "settings_title": "Postavke",
@@ -163,7 +163,7 @@
       "grid_desc": "Dodirnite pločicu — trenutačna radnja ili polje za unos dolje. Zvjezdica u kutu pričvršćuje favorite na početak.",
       "bottom_title": "Unos",
       "bottom_desc": "Polja za unos pitanja ili ciljnog jezika pojavljuju se ovdje.",
-      "fab_title": "Zatvorite izbornik",
+      "fab_title": "Zatvori izbornik",
       "fab_desc": "Ponovni klik/dodir zatvara izbornik."
     }
   },
@@ -263,28 +263,28 @@
     },
     "items": {
       "copy": {
-        "label": "Kopirajte tekst",
-        "desc": "Kopirajte cijeli pročitani tekst u međuspremnik."
+        "label": "Kopiraj tekst",
+        "desc": "Kopirati cijeli pročitani tekst u međuspremnik."
       },
       "translate": {
-        "label": "Prevedite",
-        "desc": "Prevedite tekst na drugi jezik."
+        "label": "Prevedi",
+        "desc": "Prevesti tekst na drugi jezik."
       },
       "summary": {
         "label": "Sažetak",
-        "desc": "Izradite sažet sažetak dokumenta."
+        "desc": "Izraditi sažet sažetak dokumenta."
       },
       "structure": {
         "label": "Struktura",
-        "desc": "Izradite sadržaj i strukturu teksta."
+        "desc": "Izraditi sadržaj i strukturu teksta."
       },
       "question": {
-        "label": "Postavite pitanje",
-        "desc": "Postavite pitanje o dokumentu i dobijte odgovor putem AI-ja."
+        "label": "Postavi pitanje",
+        "desc": "Postaviti pitanje o dokumentu i dobiti odgovor umjetne inteligencije."
       },
       "keywords": {
         "label": "Ključne riječi",
-        "desc": "Izdvojite najvažnije ključne riječi i stručne pojmove.",
+        "desc": "Izdvojiti najvažnije ključne riječi i stručne pojmove.",
         "prompt": "Izdvoji 10 najvažnijih ključnih riječi i temeljnih pojmova iz ovog pročitanog teksta. Navedi ih s kratkim objašnjenjem."
       },
       "timeline": {
@@ -294,157 +294,157 @@
       },
       "risks": {
         "label": "Analiza rizika",
-        "desc": "Prepoznajte rizike i znakove upozorenja.",
+        "desc": "Prepoznati rizike i znakove upozorenja.",
         "prompt": "Analiziraj ovaj tekst s obzirom na rizike, znakove upozorenja i moguće probleme. Navedi ih poredane po ozbiljnosti."
       },
       "entities": {
         "label": "Osobe i mjesta",
-        "desc": "Izdvojite aktere i mjesta iz teksta.",
+        "desc": "Izdvojiti aktere i mjesta iz teksta.",
         "prompt": "Izdvoji sve spomenute osobe, tvrtke, mjesta i ustanove iz ovog pročitanog teksta s pripadajućim kontekstom."
       },
       "sentiment": {
         "label": "Analiza raspoloženja",
-        "desc": "Analizirajte ton i raspoloženje teksta.",
+        "desc": "Analizirati ton i raspoloženje teksta.",
         "prompt": "Provedi analizu raspoloženja ovog teksta. Odredi ton (pozitivan/negativan/neutralan), emocije i vrijednosne formulacije."
       },
       "questions": {
-        "label": "Izvedite pitanja",
+        "label": "Otvorena pitanja",
         "desc": "Otkrivanje nerazjašnjenih pitanja i proturječnosti.",
         "prompt": "Koja otvorena pitanja, nejasnoće ili proturječnosti pronalaziš u ovom tekstu? Navedi sve."
       },
       "glossary": {
         "label": "Glosar",
-        "desc": "Razumljivo objasnite stručne pojmove.",
+        "desc": "Razumljivo objasniti stručne pojmove.",
         "prompt": "Izradi glosar svih stručnih pojmova i neobičnih izraza u ovom tekstu s jednostavnim objašnjenjima."
       },
       "invoice": {
-        "label": "Provjerite račun",
-        "desc": "Provjerite stavke računa i ukupne iznose.",
+        "label": "Provjeri račun",
+        "desc": "Provjeriti stavke računa i ukupne iznose.",
         "prompt": "Provjeri ovaj pročitani račun: Podudaraju li se stavke, količine, jedinične cijene i ukupan iznos? Ima li nepravilnosti?"
       },
       "costs": {
         "label": "Popis troškova",
-        "desc": "Strukturirano sažmite troškove.",
+        "desc": "Strukturirano sažeti troškove.",
         "prompt": "Iz ovog pročitanog teksta izradi strukturirani popis troškova s kategorijama, pojedinačnim stavkama i ukupnim iznosom."
       },
       "compare": {
         "label": "Usporedba cijena",
-        "desc": "Usporedite cijene s tržišnim cijenama.",
+        "desc": "Usporediti cijene s tržišnim cijenama.",
         "prompt": "Izradi usporedbu cijena proizvoda ili usluga spomenutih u ovom tekstu. Potraži na internetu aktualne tržišne cijene i izradi usporedbu s odstupanjima u % i €."
       },
       "budget": {
         "label": "Proračunski plan",
-        "desc": "Izradite proračun iz brojki u tekstu.",
+        "desc": "Izraditi proračun iz brojki u tekstu.",
         "prompt": "Iz brojki spomenutih u ovom tekstu izradi strukturirani proračunski plan s prihodima, rashodima i saldom."
       },
       "roi": {
-        "label": "Izračunajte ROI",
-        "desc": "Izračunajte prinos i amortizaciju.",
+        "label": "Izračunaj ROI",
+        "desc": "Izračunati prinos i amortizaciju.",
         "prompt": "Na temelju brojki u ovom tekstu izračunaj povrat ulaganja (ROI), vrijeme amortizacije i neto dobit."
       },
       "offer": {
-        "label": "Procijenite ponudu",
-        "desc": "Kritički procijenite ponudu ili ugovor.",
+        "label": "Procijeni ponudu",
+        "desc": "Kritički procijeniti ponudu ili ugovor.",
         "prompt": "Procijeni ovu ponudu/ovaj ugovor: Koji su najvažniji uvjeti? Što je povoljno, a što nepovoljno? Postoji li prostor za pregovaranje?"
       },
       "kpi": {
-        "label": "Izdvojite KPI-je",
+        "label": "Izdvoji KPI-je",
         "desc": "Pokazatelji i metrike iz teksta.",
         "prompt": "Izdvoji sve pokazatelje (KPI-je), metrike i pokazatelje uspješnosti iz ovog teksta i razvrstaj ih po kategorijama."
       },
       "taxes": {
         "label": "Porezna važnost",
-        "desc": "Istaknite porezno važan sadržaj.",
+        "desc": "Istaknuti porezno važan sadržaj.",
         "prompt": "Odredi sve porezno važne informacije, dokaze i stavke u ovom dokumentu. Što se može odbiti?"
       },
       "supplier": {
         "label": "Usporedba dobavljača",
-        "desc": "Usporedite dobavljače i uvjete.",
+        "desc": "Usporediti dobavljače i uvjete.",
         "prompt": "Od dobavljača, cijena i uvjeta spomenutih u ovom dokumentu izradi usporednu tablicu za donošenje odluke."
       },
       "contract": {
-        "label": "Provjerite ugovor",
-        "desc": "Provjerite ugovorne odredbe i rizike.",
-        "prompt": "Analiziraj ovaj ugovor: Koje su odredbe neobične ili nepovoljne? Na što bih posebno trebao paziti? Ima li zamki?"
+        "label": "Provjeri ugovor",
+        "desc": "Provjeriti ugovorne odredbe i rizike.",
+        "prompt": "Analiziraj ovaj ugovor: Koje su odredbe neobične ili nepovoljne? Na što treba posebno paziti? Ima li zamki?"
       },
       "clauses": {
-        "label": "Izdvojite odredbe",
-        "desc": "Navedite odredbe, rokove i obveze.",
+        "label": "Izdvoji odredbe",
+        "desc": "Navesti odredbe, rokove i obveze.",
         "prompt": "Izdvoji sve važne odredbe, rokove, obveze i prava iz ovog ugovora i pregledno ih navedi."
       },
       "legal_sum": {
         "label": "Pravni sažetak",
-        "desc": "Objasnite pravni dokument jednostavnim jezikom.",
+        "desc": "Objasniti pravni dokument jednostavnim jezikom.",
         "prompt": "Objasni bitan sadržaj ovog pravnog dokumenta jednostavnim, jasnim jezikom bez stručnog žargona."
       },
       "deadlines": {
-        "label": "Istaknite rokove",
-        "desc": "Izdvojite sve rokove i krajnje datume.",
+        "label": "Istakni rokove",
+        "desc": "Izdvojiti sve rokove i krajnje datume.",
         "prompt": "Kronološki navedi sve rokove, trajanja, otkazne rokove i vremenski kritične datume iz ovog dokumenta."
       },
       "gdpr": {
         "label": "Provjera GDPR-a",
-        "desc": "Provjerite rizike za zaštitu podataka.",
+        "desc": "Provjeriti rizike za zaštitu podataka.",
         "prompt": "Provjeri važnost ovog dokumenta za GDPR: Koji se osobni podaci obrađuju? Postoje li rizici za zaštitu podataka?"
       },
       "email": {
-        "label": "Sastavite e-poštu",
-        "desc": "Napišite e-poštu na temelju dokumenta.",
+        "label": "Sastavi e-poštu",
+        "desc": "Napisati e-poštu na temelju dokumenta.",
         "prompt": "Sastavi profesionalnu e-poštu na temelju sadržaja ovog OCR dokumenta. Ton: činjeničan i jasan."
       },
       "reply": {
-        "label": "Formulirajte odgovor",
+        "label": "Formuliraj odgovor",
         "desc": "Profesionalan odgovor na ovaj dopis.",
         "prompt": "Formuliraj primjeren, profesionalan odgovor na ovaj dopis/ovaj upit."
       },
       "present": {
         "label": "Prezentacija",
-        "desc": "Izvedite strukturu prezentacije.",
+        "desc": "Pripremiti strukturu prezentacije.",
         "prompt": "Izradi nacrt prezentacije (5-7 slajdova) na temelju ovog dokumenta s naslovom, ključnim porukama i prijedlozima vizualizacije."
       },
       "minutes": {
-        "label": "Izradite zapisnik",
-        "desc": "Izradite zapisnik sastanka iz teksta.",
+        "label": "Izradi zapisnik",
+        "desc": "Izraditi zapisnik sastanka iz teksta.",
         "prompt": "Iz ovog teksta izradi strukturirani zapisnik sastanka s dnevnim redom, odlukama, otvorenim točkama i odgovornim osobama."
       },
       "press": {
         "label": "Priopćenje za medije",
-        "desc": "Izradite priopćenje za medije iz dokumenta.",
+        "desc": "Izraditi priopćenje za medije iz dokumenta.",
         "prompt": "Sastavi profesionalno priopćenje za medije na temelju najvažnijih informacija iz ovog dokumenta."
       },
       "simplify": {
-        "label": "Pojednostavnite",
-        "desc": "Preformulirajte tekst jednostavnim jezikom.",
+        "label": "Pojednostavni",
+        "desc": "Preformulirati tekst jednostavnim jezikom.",
         "prompt": "Prepiši ovaj tekst jednostavnim, jasnim jezikom (indeks čitljivosti: razina 8. razreda). Zadrži sve važne informacije."
       },
       "bullet": {
         "label": "Natuknice",
-        "desc": "Sažmite ključne točke u natuknice.",
+        "desc": "Sažeti ključne točke u natuknice.",
         "prompt": "Izdvoji najvažnije točke iz ovog teksta i navedi ih kao sažete natuknice (najviše 15 točaka)."
       },
       "table": {
-        "label": "Izradite tablicu",
-        "desc": "Pretvorite informacije u tablični oblik.",
+        "label": "Izradi tablicu",
+        "desc": "Pretvoriti informacije u tablični oblik.",
         "prompt": "Pretvori sve strukturirane informacije (popise, usporedbe, podatke) iz ovog teksta u pregledne tablice."
       },
       "action": {
         "label": "Popis zadataka",
-        "desc": "Izvedite korake i zadatke.",
+        "desc": "Odrediti korake i zadatke.",
         "prompt": "Iz ovog dokumenta izradi prioritetni popis zadataka s konkretnim koracima, odgovornim osobama i rokovima."
       },
       "faq": {
-        "label": "Izradite FAQ",
-        "desc": "Izradite FAQ iz sadržaja dokumenta.",
+        "label": "Izradi FAQ",
+        "desc": "Izraditi FAQ iz sadržaja dokumenta.",
         "prompt": "Iz ovog dokumenta izradi odjeljak FAQ s 10 najčešćih pitanja i preciznim odgovorima."
       },
       "abstract": {
         "label": "Sažetak rada",
-        "desc": "Napišite znanstveni sažetak.",
+        "desc": "Napisati znanstveni sažetak.",
         "prompt": "Napiši znanstveni sažetak (najviše 250 riječi) za ovaj dokument s ciljem, metodom, rezultatima i zaključkom."
       },
       "linkedin": {
         "label": "Objava na LinkedInu",
-        "desc": "Izradite objavu na LinkedInu iz sadržaja.",
+        "desc": "Izraditi objavu na LinkedInu iz sadržaja.",
         "prompt": "Izradi privlačnu objavu na LinkedInu (najviše 1300 znakova) na temelju ključnih poruka ovog dokumenta. S 3 relevantna hashtaga."
       }
     },
@@ -469,8 +469,12 @@
     }
   },
   "lang_hint": {
-    "auto_applied": "{lang} je prepoznat i korišten za čitanje. Jezik možeš promijeniti u bilo kojem trenutku.",
-    "uncertain": "Jezik nije pouzdano prepoznat. Koristit će se {lang}.",
-    "dismiss": "Ne sada"
+    "auto_applied": "Prepoznati jezik: {lang}. Korišten je za čitanje. Jezik možete promijeniti u bilo kojem trenutku.",
+    "uncertain": "Jezik nije pouzdano prepoznat. Koristit će se jezik: {lang}.",
+    "dismiss": "Ne sada",
+    "status_auto": "{lang} (automatski prepoznato)",
+    "status_uncertain": "{lang} (prepoznavanje nije sigurno)",
+    "status_manual": "{lang} (ručno odabrano)",
+    "status_system": "{lang} (automatski)"
   }
 }

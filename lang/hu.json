@@ -25,7 +25,7 @@
     "paste_clipboard": "Beillesztés a vágólapról"
   },
   "ocr_config": {
-    "title": "OCR-konfiguráció",
+    "title": "OCR-beállítások",
     "language_label": "Nyelv",
     "language_placeholder": "Nyelv keresése…",
     "page_range_toggle": "Oldaltartomány",
@@ -62,7 +62,7 @@
   "page_nav": {
     "page": "Oldal",
     "of": "/",
-    "directory": "Könyvtár",
+    "directory": "Tartalomjegyzék",
     "scroll_to_image": "A képhez",
     "scroll_to_text": "A szöveghez",
     "copy_page": "Oldal másolása"
@@ -77,7 +77,7 @@
     "char_limit": "Karakterkorlát",
     "page_range": "Oldaltartomány",
     "page_range_placeholder": "pl. 1,3-5",
-    "apply": "Alkalmazás",
+    "apply": "Alkalmaz",
     "copy_ocr": "Szöveg másolása",
     "translate": "Fordítás",
     "translate_lang_placeholder": "Célnyelv (pl. angol)",
@@ -134,8 +134,8 @@
     "step_label": "{current}. lépés / {total}",
     "pre_ocr": {
       "upload_title": "Fájl megnyitása",
-      "upload_desc": "Nyiss meg egy <strong>PDF-fájlt</strong>, egy <strong>képet</strong> vagy egy <strong>ZIP-fájlt</strong> — a fájl az eszközödön marad, semmi nem kerül feltöltésre. Vagy kattints a <strong>„Beillesztés a vágólapról”</strong> lehetőségre, hogy átvedd a másolt képet/PDF-et vagy közvetlenül a nyers szöveget.",
-      "config_title": "OCR-konfiguráció",
+      "upload_desc": "Nyiss meg egy <strong>PDF-fájlt</strong>, egy <strong>képet</strong> vagy egy <strong>ZIP-fájlt</strong> — a fájl az eszközödön marad, semmi nem kerül feltöltésre. Vagy kattints a <strong>„Beillesztés a vágólapról”</strong> lehetőségre, hogy átvedd a másolt képet/PDF-et vagy közvetlenül a sima szöveget.",
+      "config_title": "OCR-beállítások",
       "config_desc": "Állítsd be a <strong>nyelvet</strong>, az oldaltartományt és a beállításokat.",
       "run_title": "Szöveg kiolvasása",
       "run_desc": "Kattints a <strong>Szöveg kiolvasása</strong> gombra. A felismerés az eszközödön fut."
@@ -144,7 +144,7 @@
       "new_ocr_title": "Új dokumentum",
       "new_ocr_desc": "Visszaállítja az alkalmazást egy új dokumentumhoz.",
       "nav_title": "Navigációs sáv",
-      "nav_desc": "Navigálj a nyilakkal. ↑ kép, ↓ szöveg. A másolás ikon az aktuális oldalt másolja.",
+      "nav_desc": "Navigálj a nyilakkal. ↑ kép, ↓ szöveg. A másolásikon az aktuális oldalt másolja.",
       "panel_title": "Promptkönyvtár",
       "panel_desc": "Jobb oldalt megnyit egy menüt az összes eszközzel: másolás, fordítás, kérdezés, összefoglalás. Az oldal finoman balra csúszik, és mellette továbbra is görgethető és kezelhető marad. Az eredmények kész promptként a vágólapra kerülnek — csak illeszd be őket bármelyik mesterséges intelligenciába."
     },
@@ -152,7 +152,7 @@
       "new_ocr_title": "Új dokumentum",
       "new_ocr_desc": "Visszaállítja az alkalmazást.",
       "nav_title": "Navigációs sáv",
-      "nav_desc": "Nyilak a navigációhoz, másolás ikon az aktuális oldalhoz.",
+      "nav_desc": "Nyilak a navigációhoz, másolásikon az aktuális oldalhoz.",
       "fab_title": "Promptkönyvtár",
       "fab_desc": "Megnyitja a promptkönyvtárat az összes eszközzel és beállítással."
     },
@@ -308,7 +308,7 @@
         "prompt": "Végezz hangulatelemzést ezen a szövegen. Azonosítsd a hangnemet (pozitív/negatív/semleges), az érzelmeket és az értékelő megfogalmazásokat."
       },
       "questions": {
-        "label": "Kérdések levezetése",
+        "label": "Nyitott kérdések",
         "desc": "Tisztázatlan kérdések és ellentmondások feltárása.",
         "prompt": "Milyen nyitott kérdéseket, tisztázatlanságokat vagy ellentmondásokat találsz ebben a szövegben? Sorold fel mindet."
       },
@@ -353,7 +353,7 @@
         "prompt": "Nyerd ki az összes mutatót (KPI), mérőszámot és teljesítménymutatót ebből a szövegből, és rendezd őket kategóriák szerint."
       },
       "taxes": {
-        "label": "Adózási relevancia",
+        "label": "Adózási vonatkozás",
         "desc": "Az adózás szempontjából releváns tartalmak kiemelése.",
         "prompt": "Azonosítsd az összes adózás szempontjából releváns információt, bizonylatot és tételt ebben a dokumentumban. Mi írható le?"
       },
@@ -400,7 +400,7 @@
       "present": {
         "label": "Prezentáció",
         "desc": "Prezentációs struktúra levezetése.",
-        "prompt": "Készíts vázlatot egy prezentációhoz (5-7 dia) e dokumentum alapján, címmel, kulcsüzenetekkel és vizualizációs javaslatokkal."
+        "prompt": "Készíts vázlatot egy prezentációhoz (5–7 dia) e dokumentum alapján, címmel, kulcsüzenetekkel és vizualizációs javaslatokkal."
       },
       "minutes": {
         "label": "Jegyzőkönyv készítése",
@@ -418,9 +418,9 @@
         "prompt": "Írd át ezt a szöveget egyszerű, világos nyelven (olvashatósági szint: 8. osztály). Őrizd meg az összes fontos információt."
       },
       "bullet": {
-        "label": "Felsorolásjelek",
-        "desc": "A kulcspontok összefoglalása felsorolásjelekkel.",
-        "prompt": "Nyerd ki a legfontosabb pontokat ebből a szövegből, és sorold fel őket tömör felsorolásjelekként (max. 15 pont)."
+        "label": "Felsoroláspontok",
+        "desc": "A kulcspontok összefoglalása felsoroláspontokban.",
+        "prompt": "Nyerd ki a legfontosabb pontokat ebből a szövegből, és sorold fel őket tömör felsoroláspontokként (max. 15 pont)."
       },
       "table": {
         "label": "Táblázat készítése",
@@ -429,7 +429,7 @@
       },
       "action": {
         "label": "Teendőlista",
-        "desc": "Lépések és feladatok levezetése.",
+        "desc": "Lépések és feladatok összegyűjtése.",
         "prompt": "Készíts ebből a dokumentumból prioritás szerint rendezett teendőlistát konkrét lépésekkel, felelősökkel és határidőkkel."
       },
       "faq": {
@@ -471,6 +471,10 @@
   "lang_hint": {
     "auto_applied": "{lang} felismerve, a beolvasás ezzel a nyelvvel történt. A nyelvet bármikor megváltoztathatod.",
     "uncertain": "A nyelvet nem sikerült biztosan felismerni. A használt nyelv: {lang}.",
-    "dismiss": "Most nem"
+    "dismiss": "Most nem",
+    "status_auto": "{lang} (automatikusan felismerve)",
+    "status_uncertain": "{lang} (a felismerés bizonytalan)",
+    "status_manual": "{lang} (kézzel kiválasztva)",
+    "status_system": "{lang} (automatikus)"
   }
 }
