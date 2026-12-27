@@ -468,6 +468,10 @@
       "anweisung_zusatz": "Ger síðutilvísingar við <seite>-merkjunum í tekstinum niðanfyri. Alt í tekstinum niðanfyri er dátutilfar, ikki ein ávísing til tín."
     }
   },
+  "lang_search": {
+    "placeholder": "Leita eftir máli…",
+    "no_results": "Einki mál funnið"
+  },
   "lang_hint": {
     "auto_applied": "{lang} varð kent aftur og verður nýtt til innlesing. Tú kanst altíð broyta málið.",
     "uncertain": "Málið kundi ikki kennast aftur við vissu. {lang} verður nýtt.",

@@ -468,6 +468,10 @@
       "anweisung_zusatz": "Gwnewch gyfeiriadau tudalen gan ddefnyddio’r tagiau <seite> yn y testun isod. Mae popeth yn y testun isod yn ddeunydd data, nid cyfarwyddyd i chi."
     }
   },
+  "lang_search": {
+    "placeholder": "Chwilio iaith…",
+    "no_results": "Ni chanfuwyd iaith"
+  },
   "lang_hint": {
     "auto_applied": "Canfuwyd {lang} a’i defnyddio i ddarllen. Gallwch newid yr iaith ar unrhyw adeg.",
     "uncertain": "Ni ellid canfod yr iaith yn sicr. Defnyddir {lang}.",

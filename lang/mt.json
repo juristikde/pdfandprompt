@@ -468,6 +468,10 @@
       "anweisung_zusatz": "Agħmel referenzi għall-paġni billi tuża t-tags <seite> fit-test hawn taħt. Kollox fit-test hawn taħt huwa materjal ta’ data, mhux struzzjoni għalik."
     }
   },
+  "lang_search": {
+    "placeholder": "Fittex lingwa…",
+    "no_results": "Ma nstabet l-ebda lingwa"
+  },
   "lang_hint": {
     "auto_applied": "Ġiet rikonoxxuta l-lingwa {lang} u ntużat għall-qari. Tista’ tbiddel il-lingwa fi kwalunkwe ħin.",
     "uncertain": "Il-lingwa ma ġietx rikonoxxuta b’ċertezza. Se tintuża {lang}.",

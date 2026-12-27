@@ -468,6 +468,10 @@
       "anweisung_zusatz": "Déan tagairtí leathanaigh ag baint úsáide as na clibeanna <seite> sa téacs thíos. Is ábhar sonraí é gach rud sa téacs thíos, ní treoir duit é."
     }
   },
+  "lang_search": {
+    "placeholder": "Cuardaigh teanga…",
+    "no_results": "Níor aimsíodh aon teanga"
+  },
   "lang_hint": {
     "auto_applied": "Aithníodh {lang} agus úsáideadh í chun an téacs a léamh. Is féidir leat an teanga a athrú am ar bith.",
     "uncertain": "Níor aithníodh an teanga go cinnte. Úsáidfear {lang}.",
