@@ -1664,7 +1664,7 @@ function renderLibMobile(search=''){
     const items=filteredLib(search);
     if(!items.length){grid.innerHTML=`<div class="mmenu-no-results">Keine Ergebnisse</div>`;return;}
     grid.innerHTML=items.map(p=>`
-        <button class="mmenu-lib-btn${isPinned(p.id)?' pinned-btn':''}${_activeMobApp===p.id?' active':''}" id="mlib-${p.id}" onclick="handleLibClick('${p.id}')" title="${pdfpLibText(p,'desc')}">
+        <button class="mmenu-lib-btn${isPinned(p.id)?' pinned-btn':''}${_activeMobApp===p.id&&pdfpLibTileFocus(p)?' active':''}" id="mlib-${p.id}" onclick="handleLibClick('${p.id}')"${pdfpLibTileFocus(p)?` aria-expanded="${_activeMobApp===p.id}"`:''} title="${pdfpLibText(p,'desc')}">
             <span class="mmenu-lib-pin-btn" onclick="event.stopPropagation();togglePin('${p.id}')" title="Anheften">${isPinned(p.id)?'★':'☆'}</span>
             <div class="mmenu-lib-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICON[p.icon]||ICON.doc}</svg></div>
             <div class="mmenu-lib-label">${pdfpLibText(p,'label')}</div>
@@ -1673,20 +1673,25 @@ function renderLibMobile(search=''){
 
 function handleLibClick(id){
     const p=LIBRARY.find(x=>x.id===id);if(!p)return;
-    // toggle off if already active with panel
-    if(_activeMobApp===id&&p.panel){clearMobActive();return;}
-    // dim others if has panel
-    if(p.panel||p.prompt||p.action){
+    if(pdfpLibTileFocus(p)){
+        /* Panel-Kachel: weitere Eingabe/Aktion folgt, Fokus + Abdunkeln wie bisher.
+           Erneuter Klick auf die aktive Kachel schliesst das Panel. */
+        if(_activeMobApp===id){clearMobActive();return;}
         _activeMobApp=id;
         document.querySelectorAll('.mmenu-lib-btn').forEach(b=>{
             const bid=b.id.replace('mlib-','');
             b.classList.toggle('active',bid===id);
-            b.classList.toggle('dimmed',bid!==id&&!!_activeMobApp);
+            b.classList.toggle('dimmed',bid!==id);
+            if(b.hasAttribute('aria-expanded'))b.setAttribute('aria-expanded',String(bid===id));
         });
+        if(p.panel==='qa'){showMobBottom('qa');}
+        else if(p.panel==='translate'){showMobBottom('translate');}
+        return;
     }
-    if(p.panel==='qa'){showMobBottom('qa');}
-    else if(p.panel==='translate'){showMobBottom('translate');}
-    else if(p.prompt){runLibPromptMobile(p);}
+    /* Ein-Klick-Aktion: sofort kopieren, kein Fokus-/Dimm-Zustand auf der
+       Kachel und keine Abdunkelung der anderen; Rueckmeldung nur per Toast.
+       Ein offenes Panel bleibt offen (Kopieren schliesst nichts). */
+    if(p.prompt){runLibPromptMobile(p);}
     else if(p.action){window[p.action]?.();}
 }
 
@@ -1702,7 +1707,7 @@ function runLibPromptMobile(p){
 
 function clearMobActive(){
     _activeMobApp=null;
-    document.querySelectorAll('.mmenu-lib-btn').forEach(b=>b.classList.remove('active','dimmed'));
+    document.querySelectorAll('.mmenu-lib-btn').forEach(b=>{b.classList.remove('active','dimmed');if(b.hasAttribute('aria-expanded'))b.setAttribute('aria-expanded','false');});
     closeMobBottom();
 }
 
@@ -3022,6 +3027,12 @@ function pdfpAppendFiles(existing,incoming){
   }
   return{files,added,skipped};
 }
+
+/* Prompt-Bibliothek: Fokus-/Dimm-Zustand nur fuer Kacheln mit Panel
+   (weitere Eingabe/Aktion danach, z. B. Frage stellen, Uebersetzen).
+   Reine Ein-Klick-Aktionen (Text kopieren, alle Prompts ohne Eingabefeld)
+   kopieren sofort und setzen weder aktives Tile noch Abdunkeln. */
+function pdfpLibTileFocus(p){return !!(p&&p.panel);}
 
 /* PDFP-PURE-END */
 
